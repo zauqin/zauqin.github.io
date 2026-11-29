@@ -1,0 +1,1734 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="assets/logo.jpg" />
+    <title>DrJ — Dr Josh's Neighbourhood Dental · Toronto</title>
+    <meta name="description" content="DrJ — Dr Josh's Neighbourhood Dental, 18 Wynford Drive, Suite 309, Toronto. Your personalized dental experience. Call 416-757-8977." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+
+      /* ——— Calla tokens, pure white base ——— */
+      :root {
+        --bg: #FFFFFF;
+        --mint: #E3F4F6;
+        --mint-2: #D5EEF1;
+        --soft: #F2F8FA;
+        --ink: #0A2533;
+        --ink-2: #2E4A57;
+        --ink-3: #4F6877;
+        --teal: #097482;
+        --teal-deep: #075F6B;
+        --green: #22B07D;
+        --gold: #AE7318;
+        --border: #DCE7EC;
+        --card: #FFFFFF;
+        --shadow-md: rgba(10, 37, 51, 0.35) 0px 8px 18px -12px;
+        --shadow-lg: rgba(10, 37, 51, 0.45) 0px 18px 40px -18px;
+        --ease: transform 0.28s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.28s, background-color 0.25s, color 0.25s, border-color 0.25s;
+        --font-d: "Fraunces", Georgia, serif;
+        --font-b: "Inter", sans-serif;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: var(--font-b);
+        background: var(--bg);
+        color: var(--ink);
+        font-size: 16px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      img { max-width: 100%; display: block; }
+      a { color: var(--teal-deep); }
+      :focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; border-radius: 4px; }
+      .wrap { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+
+      h1, h2, h3 { font-family: var(--font-d); font-weight: 600; line-height: 1.08; letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+      .label { display: block; font-size: 13px; font-weight: 600; color: var(--teal); margin-bottom: 14px; }
+      .sec { padding: 76px 0; }
+      .sec-head { max-width: 640px; margin-bottom: 34px; }
+      .sec-head h2 { font-size: clamp(32px, 4.4vw, 50px); }
+      .sec-head p { color: var(--ink-2); margin: 12px 0 0; font-size: 17px; }
+      .fine { font-size: 13px; color: var(--ink-3); margin-top: 12px; }
+      .stars { color: var(--gold); letter-spacing: 2px; font-size: 15px; }
+      .num { font-variant-numeric: tabular-nums; }
+
+      /* ——— Scroll reveal ——— */
+      .rv { transform: translateY(14px); transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1); }
+      .rv.in { transform: none; }
+
+      /* ——— Header: logo left · links centre · book right (Calla PDF) ——— */
+      header.site {
+        position: sticky; top: 0; z-index: 60;
+        background: rgba(255, 255, 255, 0.94);
+        backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--border);
+      }
+      .bar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; height: 78px; }
+      .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; justify-self: start; min-width: 0; }
+      .brand img { height: 44px; width: auto; object-fit: contain; flex: none; }
+      .brand .bname { font-family: var(--font-d); font-size: 27px; font-weight: 700; color: var(--ink); line-height: 1; letter-spacing: -0.01em; }
+      .brand .bsub { display: block; font-family: var(--font-b); font-size: 10.5px; font-weight: 500; color: var(--ink-3); margin-top: 3px; white-space: nowrap; }
+      nav.main { display: flex; gap: 2px; justify-self: center; }
+      nav.main button {
+        font-family: var(--font-b); font-size: 15px; font-weight: 500;
+        color: var(--ink-2); background: none; border: 0; cursor: pointer;
+        padding: 10px 14px; border-radius: 999px; transition: var(--ease); min-height: 44px; white-space: nowrap;
+      }
+      nav.main button:hover { color: var(--ink); background: var(--soft); }
+      nav.main button[aria-current="page"] { color: #fff; background: var(--ink); }
+      .bar-right { justify-self: end; display: flex; align-items: center; gap: 14px; }
+      .bar .phone-link { font-weight: 600; font-size: 15px; color: var(--ink); text-decoration: none; white-space: nowrap; padding: 10px 2px; font-variant-numeric: tabular-nums; }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        font-family: var(--font-b); font-weight: 600; font-size: 15px;
+        border-radius: 999px; padding: 13px 24px; min-height: 48px;
+        border: 1px solid transparent; cursor: pointer; text-decoration: none;
+        transition: var(--ease); white-space: nowrap;
+      }
+      .btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+      .btn-teal { background: var(--teal); color: #fff; }
+      .btn-teal:hover { background: var(--teal-deep); color: #fff; }
+      .btn-ink { background: var(--ink); color: #fff; }
+      .btn-ink:hover { background: var(--ink-2); color: #fff; }
+      .btn-ghost { background: var(--card); color: var(--ink); border-color: var(--border); }
+      .btn-ghost:hover { border-color: var(--teal); color: var(--teal-deep); }
+      .btn-white { background: #fff; color: var(--ink); }
+      .menu-btn { display: none; background: var(--card); border: 1px solid var(--border); border-radius: 12px; width: 48px; height: 48px; cursor: pointer; align-items: center; justify-content: center; }
+      .menu-btn svg { width: 22px; height: 22px; stroke: var(--ink); }
+      @media (max-width: 1080px) {
+        .bar { grid-template-columns: 1fr auto; }
+        nav.main {
+          display: none; position: absolute; top: 78px; left: 12px; right: 12px;
+          flex-direction: column; background: var(--card); border: 1px solid var(--border);
+          border-radius: 20px; padding: 10px; box-shadow: var(--shadow-lg); z-index: 70;
+        }
+        nav.main.open { display: flex; }
+        nav.main button { text-align: left; padding: 13px 16px; }
+        .bar .phone-link { display: none; }
+        .menu-btn { display: inline-flex; }
+      }
+      @media (max-width: 520px) { .brand .bsub { display: none; } .bar .btn-book { padding: 11px 18px; } }
+
+      /* ——— Pages (SPA views) ——— */
+      .page { display: none; }
+      .page.active { display: block; animation: pageIn 0.4s cubic-bezier(0.2, 0.7, 0.2, 1); }
+      @keyframes pageIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+      /* ——— Hero: two equal halves (Calla) ——— */
+      .hero { padding: 40px 0 0; }
+      .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; align-items: stretch; }
+      .story {
+        position: relative; border-radius: 28px; overflow: hidden;
+        min-height: 520px; width: 100%;
+        box-shadow: var(--shadow-lg); background: var(--mint);
+        touch-action: pan-y; user-select: none; cursor: grab;
+      }
+      .story:active { cursor: grabbing; }
+      .story-slide { position: absolute; inset: 0; opacity: 0; transition: opacity 0.55s ease; pointer-events: none; }
+      .story-slide.on { opacity: 1; pointer-events: auto; }
+      .story-slide img { width: 100%; height: 100%; object-fit: cover; }
+      .story-slide.on img { animation: kenburns 6s ease-out forwards; }
+      @keyframes kenburns { from { transform: scale(1.07); } to { transform: scale(1); } }
+      .story::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 30%; background: linear-gradient(transparent, rgba(10, 37, 51, 0.42)); pointer-events: none; }
+      .story-bars { position: absolute; top: 14px; left: 14px; right: 14px; display: flex; gap: 6px; z-index: 6; }
+      .story-bars .seg { flex: 1; height: 4px; border-radius: 999px; background: rgba(255, 255, 255, 0.45); overflow: hidden; }
+      .story-bars .seg i { display: block; height: 100%; width: 0; background: #fff; border-radius: 999px; }
+      .story-cap {
+        position: absolute; left: 16px; bottom: 16px; z-index: 5;
+        background: rgba(255, 255, 255, 0.94); color: var(--ink);
+        font-size: 13.5px; font-weight: 600; padding: 8px 14px; border-radius: 999px;
+        box-shadow: var(--shadow-md);
+      }
+      .story-zone { position: absolute; top: 0; bottom: 0; width: 32%; z-index: 4; background: none; border: 0; cursor: pointer; padding: 0; min-height: 0; }
+      .story-zone.prev { left: 0; } .story-zone.next { right: 0; }
+
+      /* Appointment panel (right half) */
+      .appt {
+        background: var(--soft); border: 1px solid var(--border); border-radius: 28px;
+        padding: 34px 34px 30px; display: flex; flex-direction: column; gap: 20px;
+      }
+      .appt h1 { font-size: clamp(34px, 3.6vw, 48px); font-weight: 600; }
+      .appt .lede { color: var(--ink-2); margin: 0; font-size: 16.5px; }
+      .avail { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 18px 20px; }
+      .avail .top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+      .avail .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--green); box-shadow: rgba(34,176,125,0.18) 0 0 0 4px; flex: none; }
+      .avail .day { font-family: var(--font-d); font-size: 21px; font-weight: 700; }
+      .avail .note { font-size: 13.5px; color: var(--ink-3); }
+      .slots { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 13px; }
+      .slot { font-size: 14px; font-weight: 600; color: var(--teal-deep); background: var(--mint); border: 1px solid transparent; border-radius: 999px; padding: 8px 15px; cursor: pointer; transition: var(--ease); font-family: var(--font-b); }
+      .slot:hover { border-color: var(--teal); }
+      .slot[aria-pressed="true"] { background: var(--teal); color: #fff; }
+      .doctor { display: flex; gap: 16px; align-items: center; }
+      .doctor img { width: 74px; height: 74px; border-radius: 20px; object-fit: cover; flex: none; box-shadow: var(--shadow-md); }
+      .doctor .nm { font-family: var(--font-d); font-size: 23px; font-weight: 700; line-height: 1.15; }
+      .doctor .exp { color: var(--ink-2); font-size: 14.5px; margin-top: 2px; }
+      .appt .cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
+      .team-mini { border-top: 1px solid var(--border); padding-top: 18px; margin-top: auto; }
+      .team-mini .cap { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 12px; display: block; }
+      .team-mini .faces { display: flex; align-items: center; }
+      .team-mini .faces img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 3px solid var(--soft); margin-left: -10px; background: var(--mint); }
+      .team-mini .faces img:first-child { margin-left: 0; }
+      .team-mini .names { margin-left: 14px; font-size: 14px; color: var(--ink-2); font-weight: 500; line-height: 1.45; }
+      @media (max-width: 960px) {
+        .hero-grid { grid-template-columns: 1fr; }
+        .story { min-height: 0; aspect-ratio: 4 / 3.4; }
+        .appt { padding: 26px 22px; }
+      }
+
+      /* Hygiene / care strip under hero */
+      .strip { margin-top: 26px; background: var(--card); border: 1px solid var(--border); border-radius: 24px; box-shadow: var(--shadow-md); display: grid; grid-template-columns: repeat(5, 1fr); overflow: hidden; }
+      .strip .item { padding: 20px 18px; display: flex; gap: 12px; align-items: center; border-left: 1px solid var(--border); }
+      .strip .item:first-child { border-left: 0; }
+      .strip .ic { flex: none; width: 40px; height: 40px; border-radius: 12px; background: var(--mint); display: grid; place-items: center; }
+      .strip .ic svg { width: 20px; height: 20px; stroke: var(--teal-deep); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+      .strip strong { font-family: var(--font-d); font-size: 16px; font-weight: 600; display: block; line-height: 1.2; }
+      .strip span { font-size: 12.5px; color: var(--ink-3); }
+      @media (max-width: 1000px) { .strip { grid-template-columns: repeat(2, 1fr); } .strip .item { border-left: 0; border-top: 1px solid var(--border); } .strip .item:nth-child(-n+2) { border-top: 0; } .strip .item:last-child { grid-column: 1 / -1; } }
+      @media (max-width: 520px) { .strip { grid-template-columns: 1fr; } .strip .item { border-top: 1px solid var(--border); } .strip .item:first-child { border-top: 0; } .strip .item:nth-child(2) { border-top: 1px solid var(--border); } }
+
+      /* ——— Services accordion (Calla layout) ——— */
+      .svc-layout { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 44px; align-items: start; }
+      .svc-media { position: sticky; top: 100px; border-radius: 28px; overflow: hidden; box-shadow: var(--shadow-lg); aspect-ratio: 4 / 3.5; background: var(--mint); }
+      .svc-media img { width: 100%; height: 100%; object-fit: cover; transition: opacity 0.25s ease; }
+      .svc-media img.swap { opacity: 0; }
+      .svc-media .cap { position: absolute; left: 14px; bottom: 14px; background: rgba(255,255,255,0.94); color: var(--ink); font-size: 13px; font-weight: 600; padding: 7px 13px; border-radius: 999px; }
+      .svc-row { border-top: 1px solid var(--border); }
+      .svc-row:last-child { border-bottom: 1px solid var(--border); }
+      .svc-row > button {
+        width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 14px;
+        background: none; border: 0; cursor: pointer; text-align: left;
+        padding: 20px 4px; font-family: var(--font-d); font-size: clamp(21px, 2.4vw, 27px); font-weight: 600; color: var(--ink);
+      }
+      .svc-row > button .plus { flex: none; width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--border); display: grid; place-items: center; font-size: 20px; font-weight: 400; color: var(--teal); transition: var(--ease); font-family: var(--font-b); }
+      .svc-row.open > button .plus { transform: rotate(45deg); background: var(--teal); color: #fff; border-color: var(--teal); }
+      .svc-panel { display: none; padding: 0 4px 24px; }
+      .svc-row.open .svc-panel { display: block; animation: pageIn 0.35s ease; }
+      .svc-panel p { margin: 0; color: var(--ink-2); font-size: 16px; max-width: 34em; }
+      .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+      .chip { font-size: 13px; font-weight: 600; color: var(--teal-deep); background: var(--mint); border-radius: 999px; padding: 6px 13px; }
+      .svc-panel a.more { display: inline-block; margin-top: 14px; font-weight: 600; font-size: 15px; text-decoration: none; }
+      .svc-panel a.more:hover { text-decoration: underline; }
+      @media (max-width: 900px) {
+        .svc-layout { grid-template-columns: 1fr; gap: 26px; }
+        .svc-media { position: relative; top: 0; aspect-ratio: 16 / 10; order: -1; }
+      }
+
+      /* ——— Section Q&A (small, auto-answered) ——— */
+      .qa { margin-top: 30px; background: var(--soft); border: 1px solid var(--border); border-radius: 22px; padding: 8px 22px; }
+      .qa .qa-cap { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); padding: 14px 0 2px; display: block; }
+      details.qa-item { border-top: 1px solid var(--border); }
+      details.qa-item:first-of-type { border-top: 0; }
+      details.qa-item summary { cursor: pointer; font-weight: 600; font-size: 15.5px; padding: 13px 0; list-style: none; display: flex; justify-content: space-between; gap: 12px; align-items: center; min-height: 44px; }
+      details.qa-item summary::-webkit-details-marker { display: none; }
+      details.qa-item summary::after { content: "+"; color: var(--teal); font-size: 20px; font-weight: 400; flex: none; }
+      details.qa-item[open] summary::after { content: "–"; }
+      details.qa-item p { color: var(--ink-2); margin: 0 0 14px; font-size: 15px; max-width: 44em; }
+
+      /* ——— About stats row (Calla) ——— */
+      .about-band { display: grid; grid-template-columns: 1fr 1.2fr; gap: 44px; align-items: center; }
+      .about-band h2 { font-size: clamp(30px, 4vw, 44px); }
+      .about-band p { color: var(--ink-2); margin: 12px 0 0; }
+      .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+      .stat { background: var(--card); border: 1px solid var(--border); border-radius: 22px; padding: 24px 20px; box-shadow: var(--shadow-md); }
+      .stat .v { font-family: var(--font-d); font-size: clamp(34px, 3.6vw, 46px); font-weight: 700; line-height: 1; color: var(--teal-deep); }
+      .stat .k { display: block; margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--ink); line-height: 1.35; }
+      .stat .s { display: block; margin-top: 3px; font-size: 12.5px; color: var(--ink-3); }
+      @media (max-width: 900px) { .about-band { grid-template-columns: 1fr; gap: 26px; } }
+      @media (max-width: 560px) { .stats { grid-template-columns: 1fr; } }
+
+      /* ——— Find your shade: ONE row (Calla) ——— */
+      .shade-box { background: var(--card); border: 1px solid var(--border); border-radius: 28px; padding: 26px 28px; box-shadow: var(--shadow-md); }
+      .shade-row { display: flex; align-items: stretch; gap: 22px; }
+      .shade-tabs { flex: 1; min-width: 0; }
+      .shade-scale { display: flex; justify-content: space-between; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 8px; }
+      .shade-line { display: grid; grid-template-columns: repeat(16, 1fr); gap: 5px; }
+      .shade-tab { border: 2px solid var(--border); border-radius: 10px; cursor: pointer; padding: 5px 1px 4px; text-align: center; background: var(--bg); transition: var(--ease); font-family: var(--font-b); min-height: 0; }
+      .shade-tab:hover { transform: translateY(-3px); border-color: var(--teal); }
+      .shade-tab .sw { display: block; height: 26px; border-radius: 6px; margin-bottom: 4px; border: 1px solid rgba(10,37,51,0.16); }
+      .shade-tab .lab { font-size: 11px; font-weight: 700; color: var(--ink-2); font-variant-numeric: tabular-nums; display: block; line-height: 1.2; }
+      .shade-tab[aria-pressed="true"] { border-color: var(--teal); box-shadow: 0 0 0 3px var(--mint-2); transform: translateY(-3px); }
+      .shade-result { flex: none; display: flex; align-items: center; gap: 12px; background: var(--soft); border: 1px solid var(--border); border-radius: 18px; padding: 14px 18px; }
+      .shade-result .cell .cap { font-size: 10.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); display: block; }
+      .shade-result .cell .val { font-family: var(--font-d); font-size: 34px; font-weight: 700; line-height: 1.1; }
+      .shade-result .cell.goal .val { color: var(--teal); }
+      .shade-arrow { font-size: 22px; color: var(--teal); font-weight: 700; }
+      @media (max-width: 900px) {
+        .shade-row { flex-direction: column; gap: 16px; }
+        .shade-result { align-self: flex-start; }
+        .shade-tab .lab { font-size: 9.5px; }
+        .shade-tab .sw { height: 20px; }
+        .shade-line { gap: 3px; }
+        .shade-box { padding: 20px 16px; }
+      }
+
+      /* ——— Before & after ——— */
+      .ba-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+      .ba-card { background: var(--card); border: 1px solid var(--border); border-radius: 24px; overflow: hidden; box-shadow: var(--shadow-md); }
+      .ba { position: relative; aspect-ratio: 4 / 3; overflow: hidden; touch-action: none; user-select: none; }
+      .ba img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+      .ba .after-wrap { position: absolute; inset: 0; overflow: hidden; }
+      .ba .tag-b, .ba .tag-a { position: absolute; top: 12px; z-index: 4; background: rgba(10,37,51,0.72); color: #fff; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 5px 11px; border-radius: 999px; }
+      .ba .tag-b { left: 12px; } .ba .tag-a { right: 12px; }
+      .ba .handle { position: absolute; top: 0; bottom: 0; width: 3px; background: #fff; box-shadow: 0 0 0 1px rgba(10,37,51,0.25); z-index: 5; transform: translateX(-50%); }
+      .ba .knob { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 46px; height: 46px; border-radius: 50%; background: #fff; color: var(--ink); display: grid; place-items: center; font-size: 17px; font-weight: 700; box-shadow: var(--shadow-lg); }
+      .ba input[type="range"] { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; z-index: 6; margin: 0; }
+      .ba-card .meta { padding: 16px 20px 18px; display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+      .ba-card .meta strong { font-family: var(--font-d); font-size: 19px; font-weight: 600; }
+      .ba-card .meta span { font-size: 13.5px; color: var(--ink-3); white-space: nowrap; }
+      @media (max-width: 800px) { .ba-grid { grid-template-columns: 1fr; } }
+
+      /* ——— Process: animated step by step ——— */
+      .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; position: relative; }
+      .steps::before { content: ""; position: absolute; top: 27px; left: 6%; right: 6%; height: 3px; border-radius: 999px; background: var(--mint-2); transform-origin: left; transform: scaleX(0); transition: transform 1.6s cubic-bezier(0.2,0.7,0.2,1) 0.2s; }
+      .steps.in::before { transform: scaleX(1); }
+      .step { background: var(--card); border: 1px solid var(--border); border-radius: 24px; padding: 28px 24px; opacity: 0; transform: translateY(22px); transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.2,0.7,0.2,1), box-shadow 0.28s; position: relative; }
+      .steps.in .step { opacity: 1; transform: none; }
+      .steps.in .step:nth-child(1) { transition-delay: 0.1s, 0.1s, 0s; }
+      .steps.in .step:nth-child(2) { transition-delay: 0.45s, 0.45s, 0s; }
+      .steps.in .step:nth-child(3) { transition-delay: 0.8s, 0.8s, 0s; }
+      .steps.in .step:nth-child(4) { transition-delay: 1.15s, 1.15s, 0s; }
+      .step:hover { box-shadow: var(--shadow-lg); }
+      .step .num { font-family: var(--font-d); font-size: 30px; font-weight: 700; line-height: 1; color: #fff; background: var(--teal); width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 18px; position: relative; z-index: 1; }
+      .step h3 { font-size: 21px; margin-bottom: 8px; }
+      .step p { margin: 0; color: var(--ink-2); font-size: 15px; }
+      .step .when { display: block; margin-top: 14px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--teal); }
+      @media (max-width: 1000px) { .steps { grid-template-columns: repeat(2, 1fr); } .steps::before { display: none; } }
+      @media (max-width: 560px) { .steps { grid-template-columns: 1fr; } }
+
+      /* ——— Patient stories ——— */
+      .story-feature { display: grid; grid-template-columns: 1fr 1fr; background: var(--soft); border: 1px solid var(--border); border-radius: 28px; overflow: hidden; margin-bottom: 22px; }
+      .story-feature img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4 / 3; }
+      .story-feature .body { padding: 36px; display: flex; flex-direction: column; gap: 12px; justify-content: center; }
+      .story-feature h3 { font-size: clamp(24px, 3vw, 32px); }
+      .story-feature blockquote, .story-card blockquote { margin: 0; color: var(--ink-2); font-size: 16.5px; }
+      .story-who { display: flex; align-items: center; gap: 10px; font-weight: 600; flex-wrap: wrap; }
+      .story-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+      .story-card { background: var(--card); border: 1px solid var(--border); border-radius: 24px; overflow: hidden; display: flex; flex-direction: column; transition: var(--ease); }
+      .story-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+      .story-card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+      .story-card .body { padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+      .story-card h3 { font-size: 20px; }
+      .tag { align-self: flex-start; font-size: 12px; font-weight: 700; color: var(--teal-deep); background: var(--mint); padding: 5px 12px; border-radius: 999px; }
+      @media (max-width: 900px) { .story-feature { grid-template-columns: 1fr; } .story-feature .body { padding: 26px 22px; } .story-cards { grid-template-columns: 1fr; } }
+
+      /* ——— Reviews marquee ——— */
+      .marquee-zone { overflow: hidden; padding: 6px 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); }
+      .mrow { display: flex; gap: 18px; width: max-content; padding: 8px 24px; animation: slideL 55s linear infinite; }
+      .mrow.rev { animation: slideR 62s linear infinite; margin-top: 4px; }
+      .marquee-zone:hover .mrow { animation-play-state: paused; }
+      @keyframes slideL { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+      @keyframes slideR { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+      .rcard { flex: none; width: 400px; max-width: 84vw; background: var(--card); border: 1px solid var(--border); border-radius: 22px; padding: 22px 24px; box-shadow: var(--shadow-md); display: flex; flex-direction: column; gap: 12px; }
+      .rcard p { margin: 0; color: var(--ink-2); font-size: 15.5px; flex: 1; }
+      .rcard .who { display: flex; align-items: center; gap: 12px; }
+      .rcard .ini { flex: none; width: 46px; height: 46px; border-radius: 50%; background: var(--mint); color: var(--teal-deep); display: grid; place-items: center; font-family: var(--font-d); font-weight: 700; font-size: 16px; }
+      .rcard .who strong { font-family: var(--font-d); font-size: 16.5px; font-weight: 600; display: block; line-height: 1.2; }
+      .rcard .who span { font-size: 12.5px; color: var(--ink-3); }
+
+      /* ——— Team ——— */
+      .team-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+      .member { background: var(--card); border: 1px solid var(--border); border-radius: 24px; overflow: hidden; transition: var(--ease); }
+      .member:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+      .member img { width: 100%; aspect-ratio: 4 / 4.2; object-fit: cover; }
+      .member .who { padding: 16px 18px 18px; }
+      .member h3 { font-size: 19px; }
+      .member p { margin: 2px 0 0; color: var(--teal); font-weight: 600; font-size: 14px; }
+      @media (max-width: 1000px) { .team-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 460px) { .team-grid { gap: 12px; } .member .who { padding: 12px; } .member h3 { font-size: 16px; } }
+
+      /* ——— Reserve your appointment: tooth selector booking ——— */
+      .book-sec { position: relative; overflow: hidden; background: var(--soft); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+      .book-watermark { position: absolute; inset: auto 0 -2.5vw 0; text-align: center; font-family: var(--font-d); font-weight: 700; font-size: 11.5vw; line-height: 1; color: rgba(9, 116, 130, 0.06); pointer-events: none; user-select: none; white-space: nowrap; }
+      .book-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 26px; align-items: start; position: relative; }
+      .book-card { background: #fff; border: 1px solid var(--border); border-radius: 26px; padding: 30px; box-shadow: var(--shadow-md); }
+      .book-card h3 { font-size: 23px; margin-bottom: 6px; }
+      .book-card .hint { font-size: 14px; color: var(--ink-3); margin: 0 0 18px; }
+      .jaw-label { display: flex; justify-content: space-between; align-items: baseline; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); margin: 16px 0 8px; }
+      .jaw-label .sel-count { letter-spacing: 0; text-transform: none; color: var(--teal); font-size: 13px; }
+      .teeth-row { display: grid; grid-template-columns: repeat(16, 1fr); gap: 4px; }
+      .tooth { background: none; border: 0; padding: 0; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 3px; min-height: 0; opacity: 0; transform: translateY(10px) scale(0.85); transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.2,0.7,0.2,1); font-family: var(--font-b); }
+      .teeth-in .tooth { opacity: 1; transform: none; }
+      .tooth .shape { width: 100%; max-width: 34px; aspect-ratio: 0.82; background: #fff; border: 2px solid var(--border); border-radius: 45% 45% 55% 55% / 55% 55% 70% 70%; transition: var(--ease); display: block; }
+      .tooth.lower .shape { border-radius: 55% 55% 45% 45% / 70% 70% 55% 55%; }
+      .tooth .n { font-size: 10.5px; font-weight: 700; color: var(--ink-3); font-variant-numeric: tabular-nums; line-height: 1; }
+      .tooth:hover .shape { border-color: var(--teal); transform: translateY(-2px); }
+      .tooth[aria-pressed="true"] .shape { background: var(--teal); border-color: var(--teal); transform: scale(1.08); box-shadow: 0 0 0 3px var(--mint-2); }
+      .tooth[aria-pressed="true"] .n { color: var(--teal-deep); }
+      .teeth-picked { margin-top: 14px; font-size: 14px; color: var(--ink-2); background: var(--soft); border-radius: 12px; padding: 10px 14px; }
+      .teeth-picked strong { color: var(--teal-deep); }
+      .treat-row { display: flex; flex-wrap: wrap; gap: 8px; }
+      .treat { font-size: 14px; font-weight: 600; color: var(--ink-2); background: var(--card); border: 1.5px solid var(--border); border-radius: 999px; padding: 9px 16px; cursor: pointer; transition: var(--ease); font-family: var(--font-b); }
+      .treat:hover { border-color: var(--teal); color: var(--teal-deep); }
+      .treat[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+      form.book { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      form.book .full { grid-column: 1 / -1; }
+      label.f { display: grid; gap: 6px; font-size: 14px; font-weight: 600; color: var(--ink-2); }
+      input, select, textarea { font-family: var(--font-b); font-size: 15px; color: var(--ink); background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 11px 14px; width: 100%; }
+      input:focus, select:focus, textarea:focus { border-color: var(--teal); outline: 3px solid var(--mint-2); }
+      .confirm { display: none; background: #EAF7F0; border: 1px solid var(--green); color: #14532D; border-radius: 20px; padding: 22px; margin-top: 18px; }
+      .confirm.show { display: block; animation: pageIn 0.35s ease; }
+      .confirm h3 { margin-bottom: 6px; font-size: 21px; }
+      .confirm p { margin: 0; font-size: 15px; }
+      .confirm .row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+      .book-side h2 { font-size: clamp(32px, 4.2vw, 48px); }
+      .book-side .sub { color: var(--ink-2); margin: 14px 0 0; font-size: 16.5px; max-width: 26em; }
+      .hours-mini { margin-top: 24px; display: grid; gap: 6px; font-size: 15px; color: var(--ink-2); max-width: 360px; }
+      .hours-mini .row { display: flex; justify-content: space-between; gap: 20px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+      .hours-mini strong { color: var(--ink); font-family: var(--font-d); }
+      @media (max-width: 900px) { .book-grid { grid-template-columns: 1fr; } form.book { grid-template-columns: 1fr; } .book-card { padding: 24px 18px; } .teeth-row { gap: 2px; } .tooth .n { font-size: 9px; } }
+
+      /* ——— Pricing page ——— */
+      .price-layout { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 22px; align-items: start; }
+      .plan-card { background: var(--mint); border-radius: 24px; padding: 30px 28px; }
+      .plan-card h3 { font-size: 26px; margin-bottom: 8px; }
+      .plan-card p { color: var(--ink-2); margin: 0 0 16px; font-size: 15.5px; }
+      .plan-card ul { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 10px; }
+      .plan-card li { display: flex; gap: 10px; font-weight: 500; font-size: 15.5px; }
+      .plan-card li::before { content: "✓"; color: var(--teal); font-weight: 700; }
+      .price-table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--border); border-radius: 24px; overflow: hidden; box-shadow: var(--shadow-md); display: table; }
+      .price-table th, .price-table td { text-align: left; padding: 15px 22px; border-bottom: 1px solid var(--border); font-size: 16px; }
+      .price-table thead th { font-size: 11.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-3); font-weight: 700; background: var(--soft); }
+      .price-table tbody tr:last-child td { border-bottom: 0; }
+      .price-table td.p { text-align: right; font-family: var(--font-d); font-size: 20px; font-weight: 700; color: var(--teal-deep); white-space: nowrap; }
+      .price-table th.p { text-align: right; }
+      .guide-label { display: inline-block; background: var(--soft); border: 1px solid var(--border); border-radius: 999px; padding: 9px 18px; font-size: 14px; font-weight: 600; color: var(--ink-2); margin-bottom: 20px; }
+      .price-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      .price-card { background: var(--card); border: 1px solid var(--border); border-radius: 24px; padding: 28px 24px; transition: var(--ease); position: relative; }
+      .price-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+      .price-card .pop { position: absolute; top: 18px; right: 18px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal-deep); background: var(--mint); padding: 4px 10px; border-radius: 999px; }
+      .price-card .free { font-family: var(--font-d); font-size: 30px; font-weight: 700; color: var(--teal); display: block; margin: 8px 0; }
+      .price-card h3 { font-size: 22px; }
+      .price-card p { color: var(--ink-2); font-size: 15px; margin: 0; }
+      @media (max-width: 900px) { .price-layout, .price-grid { grid-template-columns: 1fr; } .price-table th, .price-table td { padding: 13px 15px; font-size: 14.5px; } .price-table td.p { font-size: 17px; } }
+
+      /* ——— FAQ (general, About page) ——— */
+      details.faq { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 6px 22px; margin-bottom: 12px; }
+      details.faq summary { cursor: pointer; font-family: var(--font-d); font-weight: 600; font-size: 18.5px; padding: 14px 0; list-style: none; display: flex; justify-content: space-between; gap: 12px; align-items: center; min-height: 48px; }
+      details.faq summary::-webkit-details-marker { display: none; }
+      details.faq summary::after { content: "+"; color: var(--teal); font-size: 24px; font-weight: 400; }
+      details.faq[open] summary::after { content: "–"; }
+      details.faq p { color: var(--ink-2); margin: 0 0 16px; }
+
+      /* ——— Google block ——— */
+      .google-block { background: var(--card); border: 1px solid var(--border); border-radius: 28px; box-shadow: var(--shadow-md); padding: 36px 40px; display: flex; flex-wrap: wrap; gap: 26px; align-items: center; }
+      .google-block .glogo { font-family: var(--font-d); font-size: 25px; font-weight: 700; }
+      .google-block .glogo .g1 { color: #4285F4; } .google-block .glogo .g2 { color: #EA4335; } .google-block .glogo .g3 { color: #FBBC05; } .google-block .glogo .g4 { color: #34A853; }
+      .google-block .big { font-family: var(--font-d); font-size: 62px; font-weight: 700; line-height: 1; }
+      .google-block p { margin: 4px 0 0; color: var(--ink-2); }
+      @media (max-width: 700px) { .google-block { padding: 26px 22px; } .google-block .big { font-size: 48px; } }
+
+      /* ——— Split / sub-pages ——— */
+      .split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+      .split img.big { border-radius: 28px; box-shadow: var(--shadow-lg); width: 100%; aspect-ratio: 4 / 3.1; object-fit: cover; }
+      .split h2 { font-size: clamp(30px, 4vw, 44px); }
+      .split p { color: var(--ink-2); }
+      .quote { font-family: var(--font-d); font-weight: 500; font-size: clamp(21px, 2.6vw, 27px); line-height: 1.35; color: var(--ink); margin: 18px 0; }
+      .ticks { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 11px; }
+      .ticks li { display: flex; gap: 12px; align-items: flex-start; font-weight: 500; }
+      .ticks .tick { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--green); color: #fff; display: grid; place-items: center; font-size: 14px; margin-top: 2px; }
+      @media (max-width: 900px) { .split { grid-template-columns: 1fr; gap: 28px; } }
+      .page-hero { padding: 56px 0 8px; }
+      .page-hero h1 { font-size: clamp(38px, 5.2vw, 62px); font-weight: 600; max-width: 16em; }
+      .page-hero p { color: var(--ink-2); font-size: 18px; max-width: 36em; margin-top: 14px; }
+      .banner-img { border-radius: 28px; overflow: hidden; box-shadow: var(--shadow-lg); margin-top: 30px; }
+      .banner-img img { width: 100%; aspect-ratio: 21 / 8; object-fit: cover; }
+      @media (max-width: 700px) { .banner-img img { aspect-ratio: 16 / 10; } }
+      .values { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      .value-card { background: var(--mint); border-radius: 24px; padding: 28px 26px; }
+      .value-card h3 { font-size: 22px; margin-bottom: 7px; }
+      .value-card p { margin: 0; color: var(--ink-2); font-size: 15.5px; }
+      @media (max-width: 900px) { .values { grid-template-columns: 1fr; } }
+      .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; align-items: center; }
+
+      /* ——— Blog ——— */
+      .blog-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+      .post { background: var(--card); border: 1px solid var(--border); border-radius: 24px; overflow: hidden; transition: var(--ease); display: flex; flex-direction: column; text-align: left; width: 100%; padding: 0; cursor: pointer; font-family: var(--font-b); }
+      .post:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+      .post .ph { aspect-ratio: 16 / 9; overflow: hidden; }
+      .post .ph img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s; }
+      .post:hover .ph img { transform: scale(1.05); }
+      .post .body { padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 9px; flex: 1; }
+      .post h3 { font-size: 23px; line-height: 1.25; }
+      .post p { margin: 0; color: var(--ink-2); font-size: 15.5px; }
+      .post .read { margin-top: auto; font-weight: 600; color: var(--teal-deep); font-size: 15px; }
+      @media (max-width: 800px) { .blog-grid { grid-template-columns: 1fr; } }
+      .article-wrap { max-width: 760px; margin: 0 auto; }
+      .article-wrap .hero-img { border-radius: 28px; overflow: hidden; box-shadow: var(--shadow-lg); margin: 26px 0 30px; }
+      .article-wrap .hero-img img { width: 100%; aspect-ratio: 16 / 8; object-fit: cover; }
+      .article-wrap h1 { font-size: clamp(34px, 4.6vw, 52px); }
+      .article-body p { color: var(--ink-2); font-size: 17.5px; line-height: 1.75; margin: 0 0 20px; }
+      .back-link { background: none; border: 0; cursor: pointer; font: inherit; font-weight: 600; color: var(--teal-deep); padding: 8px 0; }
+
+      /* ——— Footer ——— */
+      footer.site { background: var(--ink); color: #F2F8FA; margin-top: 0; }
+      .foot { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 34px; padding: 50px 0 32px; }
+      .foot .flogo { display: flex; align-items: center; gap: 12px; }
+      .foot .flogo img { height: 46px; width: auto; object-fit: contain; background: #fff; border-radius: 10px; padding: 3px; }
+      .foot .flogo .bname { font-family: var(--font-d); font-size: 26px; font-weight: 700; }
+      .foot .flogo .bsub { display: block; font-size: 11px; color: #9DBED4; }
+      .foot h4 { font-family: var(--font-d); margin: 0 0 12px; font-size: 18px; font-weight: 600; }
+      .foot p, .foot a { color: #C9DCE6; font-size: 15px; }
+      .foot a { text-decoration: none; display: block; padding: 5px 0; min-height: 32px; }
+      .foot a:hover { color: #fff; text-decoration: underline; }
+      .foot ul { list-style: none; margin: 0; padding: 0; }
+      .foot ul button { background: none; border: 0; color: #C9DCE6; font: inherit; font-size: 15px; cursor: pointer; padding: 5px 0; min-height: 32px; display: block; }
+      .foot ul button:hover { color: #fff; text-decoration: underline; }
+      .foot-base { border-top: 1px solid rgba(255,255,255,0.16); padding: 18px 0 26px; font-size: 13.5px; color: #9DBED4; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+      @media (max-width: 800px) { .foot { grid-template-columns: 1fr; gap: 24px; } }
+
+      @media (prefers-reduced-motion: reduce) {
+        .page.active, .svc-row.open .svc-panel, .confirm.show { animation: none; }
+        html { scroll-behavior: auto; }
+        .story-slide.on img { animation: none; }
+        .mrow, .mrow.rev { animation-duration: 0.01s; }
+        .rv { transform: none; transition: none; }
+        .step { opacity: 1; transform: none; transition: none; }
+        .steps::before { transform: scaleX(1); transition: none; }
+        .tooth { opacity: 1; transform: none; transition: none; }
+        .member, .post, .price-card, .story-card, .btn, .treat, .slot { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site">
+      <div class="wrap bar">
+        <a class="brand" href="#home" data-nav="home" aria-label="DrJ — Dr Josh's Neighbourhood Dental, home">
+          <img src="assets/logo.jpg" alt="Dr Josh's Neighbourhood Dental logo mark" />
+          <span><span class="bname">DrJ</span><span class="bsub">Dr Josh's Neighbourhood Dental</span></span>
+        </a>
+        <nav class="main" id="mainNav" aria-label="Main">
+          <button type="button" data-nav="home" aria-current="page">Home</button>
+          <button type="button" data-nav="about">About</button>
+          <button type="button" data-nav="services">Services</button>
+          <button type="button" data-nav="dentist">Our dentist</button>
+          <button type="button" data-nav="pricing">Pricing</button>
+          <button type="button" data-nav="blog">Blog</button>
+        </nav>
+        <div class="bar-right">
+          <a class="phone-link" href="tel:+14167578977">416-757-8977</a>
+          <button type="button" class="btn btn-teal btn-book" data-book>Book</button>
+          <button type="button" class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+
+      <!-- ================= HOME ================= -->
+      <section class="page active" data-page="home">
+
+        <!-- Hero: LEFT story carousel · RIGHT appointment panel -->
+        <div class="wrap hero">
+          <div class="hero-grid">
+            <div class="story" id="story" role="region" aria-roledescription="carousel" aria-label="Photos from DrJ — swipe or tap to browse" tabindex="0">
+              <div class="story-bars" aria-hidden="true">
+                <span class="seg"><i></i></span><span class="seg"><i></i></span><span class="seg"><i></i></span>
+                <span class="seg"><i></i></span><span class="seg"><i></i></span><span class="seg"><i></i></span>
+              </div>
+              <div class="story-slide on">
+                <img src="assets/team.jpg" alt="Dr. Josh Resnick with his daughter, from the clinic's own website" fetchpriority="high" />
+                <span class="story-cap">Meet Dr. Josh Resnick</span>
+              </div>
+              <div class="story-slide">
+                <img src="assets/clinic.jpg" alt="Dental instruments ready for treatment, from the clinic's own website" loading="lazy" />
+                <span class="story-cap">Ready for your visit</span>
+              </div>
+              <div class="story-slide">
+                <img src="assets/calla-tile-scan-tablet.webp" alt="A gloved hand pointing at a 3D dental scan on a tablet" loading="lazy" />
+                <span class="story-cap">Digital X-rays &amp; 3D scans</span>
+              </div>
+              <div class="story-slide">
+                <img src="assets/beach.jpg" alt="Dr. Josh Resnick smiling with his partner, from the clinic's own website" loading="lazy" />
+                <span class="story-cap">A neighbourhood practice</span>
+              </div>
+              <div class="story-slide">
+                <img src="assets/calla-model.webp" alt="Hands holding a dental model showing an implant" loading="lazy" />
+                <span class="story-cap">Plans explained on a model</span>
+              </div>
+              <div class="story-slide">
+                <img src="assets/calla-hero-room.webp" alt="A modern dental treatment room with a TV screen" loading="lazy" />
+                <span class="story-cap">A TV in every room</span>
+              </div>
+              <button type="button" class="story-zone prev" id="storyPrev" aria-label="Previous photo"></button>
+              <button type="button" class="story-zone next" id="storyNext" aria-label="Next photo"></button>
+            </div>
+
+            <div class="appt">
+              <div>
+                <h1>Your personalized dental experience</h1>
+                <p class="lede" style="margin-top:10px;">All branches of dentistry, under one roof in Toronto.</p>
+              </div>
+              <div class="avail">
+                <div class="top">
+                  <span class="dot" aria-hidden="true"></span>
+                  <span class="day">Tomorrow</span>
+                  <span class="note">Appointments available · same-week bookings</span>
+                </div>
+                <div class="slots" role="group" aria-label="Preferred time tomorrow">
+                  <button type="button" class="slot" aria-pressed="false">9:00 AM</button>
+                  <button type="button" class="slot" aria-pressed="false">11:30 AM</button>
+                  <button type="button" class="slot" aria-pressed="false">2:00 PM</button>
+                  <button type="button" class="slot" aria-pressed="false">4:30 PM</button>
+                </div>
+              </div>
+              <div class="doctor">
+                <img src="assets/team.jpg" alt="Dr. Josh Resnick" />
+                <div>
+                  <div class="nm">Dr. Josh Resnick</div>
+                  <div class="exp">Families trusting Dr. Resnick for 12+ years</div>
+                </div>
+              </div>
+              <div class="cta-row">
+                <button type="button" class="btn btn-teal" data-book>Book an appointment</button>
+                <a class="btn btn-ghost" href="tel:+14167578977">416-757-8977</a>
+              </div>
+              <div class="team-mini">
+                <span class="cap">Your care team</span>
+                <div class="faces">
+                  <img src="assets/team.jpg" alt="" loading="lazy" />
+                  <img src="assets/beach.jpg" alt="" loading="lazy" />
+                  <img src="assets/team.jpg" alt="" loading="lazy" />
+                  <img src="assets/beach.jpg" alt="" loading="lazy" />
+                  <span class="names">Dr. Josh · Gail · Helena · Tara<br />and the whole DrJ team</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hygiene / care strip -->
+          <div class="strip rv" aria-label="Care at DrJ">
+            <div class="item"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3c2 3.5 6 4.6 6 9a6 6 0 1 1-12 0c0-4.4 4-5.5 6-9z"/></svg></span><div><strong>Hygiene care</strong><span>Cleanings &amp; check-ups</span></div></div>
+            <div class="item"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span><div><strong>Digital X-rays</strong><span>Clear, modern imaging</span></div></div>
+            <div class="item"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M8 12h8M12 8v8"/></svg></span><div><strong>No-putty impressions</strong><span>No slime, no gagging</span></div></div>
+            <div class="item"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M10 21h4"/></svg></span><div><strong>TV in every room</strong><span>Relax during treatment</span></div></div>
+            <div class="item"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></span><div><strong>Direct billing</strong><span>Insurance handled for you</span></div></div>
+          </div>
+        </div>
+
+        <!-- Services -->
+        <div class="wrap sec">
+          <div class="sec-head rv">
+            <span class="label">Treatments</span>
+            <h2>Our dental services</h2>
+          </div>
+          <div class="svc-layout">
+            <div class="rv">
+              <div class="svc-row open" data-img="assets/calla-tile-scan-tablet.webp" data-cap="Exam, X-rays &amp; a written plan">
+                <button type="button" aria-expanded="true">General dentistry <span class="plus" aria-hidden="true">+</span></button>
+                <div class="svc-panel">
+                  <p>Exams, fillings and complete family care, from infants to elderly.</p>
+                  <div class="chips"><span class="chip">Written plan</span><span class="chip">Second opinions welcome</span></div>
+                  <a class="more" href="#book" data-book>Book a check-up →</a>
+                </div>
+              </div>
+              <div class="svc-row" data-img="assets/clinic.jpg" data-cap="Check-ups &amp; hygiene cleanings">
+                <button type="button" aria-expanded="false">Preventative care <span class="plus" aria-hidden="true">+</span></button>
+                <div class="svc-panel">
+                  <p>Check-ups and cleanings that keep small problems small.</p>
+                  <div class="chips"><span class="chip">Every 6 months</span><span class="chip">Digital X-rays</span></div>
+                  <a class="more" href="#book" data-book>Book a cleaning →</a>
+                </div>
+              </div>
+              <div class="svc-row" data-img="assets/calla-model.webp" data-cap="Planned on a model first">
+                <button type="button" aria-expanded="false">Dental implants <span class="plus" aria-hidden="true">+</span></button>
+                <div class="svc-panel">
+                  <p>A fixed replacement for a missing tooth, planned on your X-rays.</p>
+                  <div class="chips"><span class="chip">Free consultation</span><span class="chip">Work guaranteed</span></div>
+                  <a class="more" href="#book" data-book>Book a free consult →</a>
+                </div>
+              </div>
+              <div class="svc-row" data-img="assets/calla-hero-room.webp" data-cap="Same-day effort, every time">
+                <button type="button" aria-expanded="false">Emergency care <span class="plus" aria-hidden="true">+</span></button>
+                <div class="svc-panel">
+                  <p>Toothache, a chipped tooth or a lost crown. We make every effort to see you the same day.</p>
+                  <div class="chips"><span class="chip">Same-day effort</span><span class="chip">Rule #1: no pain</span></div>
+                  <a class="more" href="tel:+14167578977">Call 416-757-8977 →</a>
+                </div>
+              </div>
+              <div class="svc-row" data-img="assets/calla-ba-after-4.webp" data-cap="A smile built for you">
+                <button type="button" aria-expanded="false">Cosmetic dentistry <span class="plus" aria-hidden="true">+</span></button>
+                <div class="svc-panel">
+                  <p>Keep your smile looking its best, or build a new one.</p>
+                  <div class="chips"><span class="chip">Often free with a cleaning</span></div>
+                  <a class="more" href="#book" data-book>Ask about cosmetics →</a>
+                </div>
+              </div>
+              <div class="svc-row" data-img="assets/calla-ba-after-3.webp" data-cap="Shade measured before &amp; after">
+                <button type="button" aria-expanded="false">Teeth whitening <span class="plus" aria-hidden="true">+</span></button>
+                <div class="svc-panel">
+                  <p>Custom take-home trays, 5–15 minutes a day. In-office whitening too.</p>
+                  <div class="chips"><span class="chip">Take-home trays</span><span class="chip">In-office option</span></div>
+                  <a class="more" href="#book" data-book>Book a whitening consult →</a>
+                </div>
+              </div>
+              <div class="svc-row" data-img="assets/calla-scan.webp" data-cap="Planned on a 3D scan">
+                <button type="button" aria-expanded="false">Orthodontics <span class="plus" aria-hidden="true">+</span></button>
+                <div class="svc-panel">
+                  <p>Braces, Invisalign and SureSmile clear aligners.</p>
+                  <div class="chips"><span class="chip">Invisalign</span><span class="chip">SureSmile</span></div>
+                  <a class="more" href="#book" data-book>Ask about aligners →</a>
+                </div>
+              </div>
+            </div>
+            <div class="svc-media rv" aria-hidden="true">
+              <img id="svcImg" src="assets/calla-tile-scan-tablet.webp" alt="" />
+              <span class="cap" id="svcCap">Exam, X-rays &amp; a written plan</span>
+            </div>
+          </div>
+          <div class="qa rv">
+            <span class="qa-cap">Services · quick answers</span>
+            <details class="qa-item"><summary>Do you take new patients?</summary><p>Yes, new patients are welcome. Call 416-757-8977 or use the booking form below.</p></details>
+            <details class="qa-item"><summary>Can I get a second opinion?</summary><p>Yes. Bring your X-rays and we will happily check another office's plan, with no pressure.</p></details>
+            <details class="qa-item"><summary>Do you see dental emergencies?</summary><p>Yes. We make every effort to see emergencies the same day. Rule #1: no pain.</p></details>
+          </div>
+        </div>
+
+        <!-- About + stats -->
+        <div class="wrap sec" style="padding-top: 8px;">
+          <div class="about-band">
+            <div class="rv">
+              <span class="label">About DrJ</span>
+              <h2>A neighbourhood dentist who puts the patient first</h2>
+              <p>Quality care and understanding at 18 Wynford Drive, Suite 309, Toronto, for the whole family.</p>
+              <div class="hero-cta">
+                <button type="button" class="btn btn-ghost" data-nav="about">More about us →</button>
+              </div>
+            </div>
+            <div class="stats rv" aria-label="Patient numbers">
+              <div class="stat"><span class="v num">98%</span><span class="k">Patient satisfaction</span><span class="s">Patients who leave happy</span></div>
+              <div class="stat"><span class="v num">4.9</span><span class="k">Average rating</span><span class="s">361 Google reviews</span></div>
+              <div class="stat"><span class="v">Same-week</span><span class="k">Appointments</span><span class="s">New patients seen fast</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Find your shade: one row -->
+        <div class="wrap sec" style="padding-top: 8px;">
+          <div class="sec-head rv">
+            <span class="label">Whitening shade guide</span>
+            <h2>Find your shade, see your goal</h2>
+            <p>Tap the tab closest to your teeth today.</p>
+          </div>
+          <div class="shade-box rv">
+            <div class="shade-row">
+              <div class="shade-tabs">
+                <div class="shade-scale"><span>Lightest</span><span>Darkest</span></div>
+                <div class="shade-line" id="shadeGrid" role="group" aria-label="VITA classical shade guide, 16 shades lightest to darkest"></div>
+              </div>
+              <div class="shade-result" aria-live="polite">
+                <div class="cell"><span class="cap">Your shade today</span><div class="val num" id="shadeNow">A3</div></div>
+                <div class="shade-arrow" aria-hidden="true">→</div>
+                <div class="cell goal"><span class="cap">Typical goal</span><div class="val num" id="shadeGoal">B2</div></div>
+              </div>
+            </div>
+            <p class="fine">Illustration only. Your dentist measures your real shade in person.</p>
+          </div>
+          <div class="qa rv">
+            <span class="qa-cap">Whitening · quick answers</span>
+            <details class="qa-item"><summary>How does take-home whitening work?</summary><p>A custom tray made for your teeth, worn just 5–15 minutes a day.</p></details>
+            <details class="qa-item"><summary>Is there an in-office option?</summary><p>Yes, in-office whitening is available too. Ask at your next cleaning.</p></details>
+            <details class="qa-item"><summary>Is a cosmetic consult free?</summary><p>Often, yes. Cosmetic consultations are often added free with a cleaning.</p></details>
+          </div>
+        </div>
+
+        <!-- Before & after -->
+        <div class="wrap sec" style="padding-top: 8px;">
+          <div class="sec-head rv">
+            <span class="label">Before &amp; after</span>
+            <h2>See the difference a visit makes</h2>
+            <p>Drag the handle to compare.</p>
+          </div>
+          <div class="ba-grid">
+            <div class="ba-card rv">
+              <div class="ba" data-ba>
+                <img src="assets/calla-ba-before-3.webp" alt="A smile before whitening, with dull, yellowed teeth" loading="lazy" />
+                <div class="after-wrap"><img src="assets/calla-ba-after-3.webp" alt="The same smile after professional whitening, bright and white" loading="lazy" /></div>
+                <span class="tag-b">Before</span><span class="tag-a">After</span>
+                <div class="handle"><span class="knob" aria-hidden="true">⇔</span></div>
+                <input type="range" min="0" max="100" value="50" aria-label="Reveal the after image for the in-chair whitening example" />
+              </div>
+              <div class="meta"><strong>In-chair whitening</strong><span>1 visit · Simulated example</span></div>
+            </div>
+            <div class="ba-card rv">
+              <div class="ba" data-ba>
+                <img src="assets/calla-ba-before-4.webp" alt="A smile before a hygiene clean and whitening, with dull teeth" loading="lazy" />
+                <div class="after-wrap"><img src="assets/calla-ba-after-4.webp" alt="The same smile after a hygiene clean and take-home whitening, bright and even" loading="lazy" /></div>
+                <span class="tag-b">Before</span><span class="tag-a">After</span>
+                <div class="handle"><span class="knob" aria-hidden="true">⇔</span></div>
+                <input type="range" min="0" max="100" value="50" aria-label="Reveal the after image for the hygiene and take-home whitening example" />
+              </div>
+              <div class="meta"><strong>Hygiene clean &amp; take-home whitening</strong><span>2 visits · Simulated example</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Process -->
+        <div class="wrap sec" style="padding-top: 8px;">
+          <div class="sec-head rv">
+            <span class="label">How it works</span>
+            <h2>Four steps to a healthier smile</h2>
+          </div>
+          <div class="steps" id="stepsRow">
+            <div class="step"><span class="num">1</span><h3>Pick a time</h3><p>Request online any time, or call 416-757-8977.</p><span class="when">Online or phone</span></div>
+            <div class="step"><span class="num">2</span><h3>Relaxed check-up</h3><p>A gentle exam, digital X-rays and impressions without the putty.</p><span class="when">Visit 1</span></div>
+            <div class="step"><span class="num">3</span><h3>Written plan &amp; cost</h3><p>Your plan and its price in writing, before any treatment.</p><span class="when">Same day · No pressure</span></div>
+            <div class="step"><span class="num">4</span><h3>Care at your pace</h3><p>Treatment when you're ready, with follow-up after.</p><span class="when">Ongoing</span></div>
+          </div>
+        </div>
+
+        <!-- Patient stories -->
+        <div class="wrap sec" style="padding-top: 8px;">
+          <div class="sec-head rv">
+            <span class="label">Patient stories</span>
+            <h2>Smiles, in their own words</h2>
+          </div>
+          <article class="story-feature rv">
+            <img src="assets/calla-story-elena2.webp" alt="A patient beaming with a wide smile" loading="lazy" />
+            <div class="body">
+              <span class="tag">Family care</span>
+              <h3>One dentist for the whole family, for over 12 years</h3>
+              <blockquote>"I have entrusted my family's dental health to Dr. Resnick for over 12 years. He is kind, caring and thorough. His staff are pleasant and professional. I highly recommend this dental practice."</blockquote>
+              <div class="story-who"><span>Max Vo</span><span class="stars" role="img" aria-label="Rated 5 out of 5 stars">★★★★★</span></div>
+            </div>
+          </article>
+          <div class="story-cards">
+            <article class="story-card rv">
+              <img src="assets/calla-story-sophie2.webp" alt="A patient laughing outdoors with a bright smile" loading="lazy" />
+              <div class="body">
+                <span class="tag">Nervous patients</span>
+                <h3>At ease, even for a nervous patient</h3>
+                <blockquote>"I am a bit of a nervous nelly at the dentist, but he makes you feel completely at ease. I had been taking my 2 small kids to a pediatric specialist — I am going to bring them to Dr. Resnick now."</blockquote>
+                <div class="story-who"><span>Amanda Kolhatkar</span><span class="stars" role="img" aria-label="Rated 5 out of 5 stars">★★★★★</span></div>
+              </div>
+            </article>
+            <article class="story-card rv">
+              <img src="assets/calla-story-daniel.webp" alt="A patient laughing with a bright white smile" loading="lazy" />
+              <div class="body">
+                <span class="tag">Extractions</span>
+                <h3>Four extractions, no pain after</h3>
+                <blockquote>"I had four extractions done. Very caring team — and no pain after."</blockquote>
+                <div class="story-who"><span>Kyle Allen</span><span class="stars" role="img" aria-label="Rated 5 out of 5 stars">★★★★★</span></div>
+              </div>
+            </article>
+            <article class="story-card rv">
+              <img src="assets/calla-story-aisha2.webp" alt="A patient smiling with confidence" loading="lazy" />
+              <div class="body">
+                <span class="tag">Hygiene</span>
+                <h3>Coming back for 13 years</h3>
+                <blockquote>"I've been going to Dr. Josh for 13 years, and I wouldn't go anywhere else. Gail, the hygienist, is amazing."</blockquote>
+                <div class="story-who"><span>Alexis Leino</span><span class="stars" role="img" aria-label="Rated 5 out of 5 stars">★★★★★</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Reviews marquee -->
+        <div class="sec" style="padding-top: 8px; padding-left: 0; padding-right: 0;">
+          <div class="wrap">
+            <div class="sec-head rv">
+              <span class="label">Google reviews</span>
+              <h2>Five stars, again and again</h2>
+              <p>Hover to pause and read.</p>
+            </div>
+          </div>
+          <div class="marquee-zone" aria-label="Patient reviews, scrolling">
+            <div class="mrow" id="revRow1"></div>
+            <div class="mrow rev" id="revRow2"></div>
+          </div>
+        </div>
+
+        <!-- Team -->
+        <div class="wrap sec" style="padding-top: 8px;">
+          <div class="sec-head rv">
+            <span class="label">Our team</span>
+            <h2>Meet your dental team</h2>
+          </div>
+          <div class="team-grid">
+            <article class="member rv">
+              <img src="assets/team.jpg" alt="Dr. Josh Resnick with his daughter, from the clinic's own website" loading="lazy" />
+              <div class="who"><h3>Dr. Josh Resnick</h3><p>Dentist</p></div>
+            </article>
+            <article class="member rv">
+              <img src="assets/beach.jpg" alt="Dr. Josh Resnick smiling with his partner, from the clinic's own website" loading="lazy" />
+              <div class="who"><h3>Gail RDH</h3><p>Hygienist</p></div>
+            </article>
+            <article class="member rv">
+              <img src="assets/team.jpg" alt="Dr. Josh Resnick with his daughter, from the clinic's own website" loading="lazy" />
+              <div class="who"><h3>Helena RDH</h3><p>Hygienist</p></div>
+            </article>
+            <article class="member rv">
+              <img src="assets/beach.jpg" alt="Dr. Josh Resnick smiling with his partner, from the clinic's own website" loading="lazy" />
+              <div class="who"><h3>Tara</h3><p>Office Manager</p></div>
+            </article>
+          </div>
+          <div class="qa rv">
+            <span class="qa-cap">Team · quick answers</span>
+            <details class="qa-item"><summary>Who will I see at my first visit?</summary><p>Dr. Josh Resnick leads your care, with our hygienists Gail and Helena and Tara at the front desk.</p></details>
+            <details class="qa-item"><summary>Do you care for the whole family?</summary><p>Yes, complete family care, from infants to elderly, under one roof.</p></details>
+            <details class="qa-item"><summary>I'm nervous about the dentist. Can you help?</summary><p>Yes. Every room has a TV, and we offer up to moderate sedation for longer procedures.</p></details>
+          </div>
+        </div>
+
+        <!-- Reserve your appointment -->
+        <div class="book-sec sec" id="book">
+          <div class="book-watermark" aria-hidden="true">DrJ Dental</div>
+          <div class="wrap">
+            <div class="sec-head rv">
+              <span class="label">Reserve your appointment</span>
+              <h2>Book your visit</h2>
+              <p>Tap the teeth that need care, pick a treatment, and send your request.</p>
+            </div>
+            <div class="book-grid">
+              <div class="book-card rv">
+                <h3>Which teeth?</h3>
+                <p class="hint">Tap any teeth that hurt, are chipped, or need a look. Skip this if you're not sure.</p>
+                <div id="teethBox">
+                  <div class="jaw-label"><span>Upper teeth</span><span class="sel-count" id="upperCount"></span></div>
+                  <div class="teeth-row" id="upperTeeth" role="group" aria-label="Upper teeth, numbers 1 to 16"></div>
+                  <div class="jaw-label"><span>Lower teeth</span><span class="sel-count" id="lowerCount"></span></div>
+                  <div class="teeth-row" id="lowerTeeth" role="group" aria-label="Lower teeth, numbers 32 to 17"></div>
+                </div>
+                <p class="teeth-picked" id="teethPicked" aria-live="polite">No teeth selected yet — that's fine, we'll check everything at your visit.</p>
+                <div class="jaw-label" style="margin-top:22px;"><span>What do you need?</span></div>
+                <div class="treat-row" id="treatRow" role="group" aria-label="Choose a treatment">
+                  <button type="button" class="treat" aria-pressed="false">Check-up</button>
+                  <button type="button" class="treat" aria-pressed="false">Cleaning</button>
+                  <button type="button" class="treat" aria-pressed="false">Whitening</button>
+                  <button type="button" class="treat" aria-pressed="false">Emergency</button>
+                  <button type="button" class="treat" aria-pressed="false">Implants</button>
+                  <button type="button" class="treat" aria-pressed="false">Aligners</button>
+                  <button type="button" class="treat" aria-pressed="false">Something else</button>
+                </div>
+              </div>
+              <div>
+                <div class="book-card rv">
+                  <h3>Your details</h3>
+                  <p class="hint">We confirm every request personally.</p>
+                  <form class="book" id="bookForm" novalidate>
+                    <label class="f">Your name
+                      <input type="text" name="name" autocomplete="name" required placeholder="Full name" />
+                    </label>
+                    <label class="f">Phone number
+                      <input type="tel" name="phone" autocomplete="tel" required placeholder="416-000-0000" />
+                    </label>
+                    <label class="f full">Preferred date
+                      <input type="date" name="date" />
+                    </label>
+                    <div class="full" id="formErr" role="alert" style="display:none;color:#B3261E;font-weight:600;font-size:14px;"></div>
+                    <div class="full">
+                      <button type="submit" class="btn btn-teal" style="width:100%;">Reserve my appointment</button>
+                    </div>
+                  </form>
+                  <div class="confirm" id="bookConfirm" role="status">
+                    <h3>Request received, <span id="confirmName">friend</span></h3>
+                    <p id="confirmSummary">We'll call to confirm your time.</p>
+                    <div class="row">
+                      <a class="btn btn-teal" id="confirmMail" href="mailto:info@drjosh.ca">Email my request</a>
+                      <a class="btn btn-ghost" href="tel:+14167578977">Call 416-757-8977</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="book-side rv" style="margin-top:26px;">
+                  <div class="hours-mini" aria-label="Opening hours">
+                    <span class="row"><strong>Mon – Wed</strong><span>9:00 – 5:00</span></span>
+                    <span class="row"><strong>Thursday</strong><span>9:00 – 6:00</span></span>
+                    <span class="row"><strong>Fri – Sat</strong><span>9:00 – 5:00</span></span>
+                    <span class="row"><strong>Sunday</strong><span>Closed</span></span>
+                  </div>
+                  <p class="fine">Hours as listed in directories, to confirm. 18 Wynford Drive, Suite 309, Toronto.</p>
+                </div>
+                <div class="qa rv">
+                  <span class="qa-cap">Booking · quick answers</span>
+                  <details class="qa-item"><summary>How can I book?</summary><p>Three ways: this online form, by phone on 416-757-8977, or by email at info@drjosh.ca.</p></details>
+                  <details class="qa-item"><summary>I'm in pain. How fast can I be seen?</summary><p>Call 416-757-8977. We make every effort to see emergencies the same day.</p></details>
+                  <details class="qa-item"><summary>Not sure which tooth it is?</summary><p>Leave the tooth chart blank. We will check everything at your visit.</p></details>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google block -->
+        <div class="wrap" style="padding: 56px 24px 64px;">
+          <div class="google-block rv" aria-label="DrJ on Google">
+            <div>
+              <span class="glogo" aria-hidden="true"><span class="g1">G</span><span class="g2">o</span><span class="g3">o</span><span class="g1">g</span><span class="g4">l</span><span class="g2">e</span></span>
+              <p style="margin-top:2px;">Dr Josh's Neighbourhood Dental, on Google</p>
+            </div>
+            <div style="display:flex;align-items:center;gap:16px;">
+              <span class="big num">4.9</span>
+              <span>
+                <span class="stars" style="font-size:19px;" aria-hidden="true">★★★★★</span>
+                <span style="display:block;color:var(--ink-2);font-size:15px;margin-top:2px;">361 Google reviews</span>
+              </span>
+            </div>
+            <p style="flex:1 1 220px;">Been cared for by Dr. Josh and the team? A short review helps the next patient find us.</p>
+            <a class="btn btn-teal" href="https://www.google.com/maps/search/?api=1&amp;query=Dr+Josh%27s+Neighbourhood+Dental+18+Wynford+Drive+Toronto" target="_blank" rel="noopener">Review us on Google</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= ABOUT ================= -->
+      <section class="page" data-page="about">
+        <div class="wrap page-hero">
+          <span class="label">About</span>
+          <h1>A neighbourhood dentist who puts the patient first</h1>
+          <p>A family practice at 18 Wynford Drive, Toronto, built on quality care and understanding.</p>
+          <div class="banner-img"><img src="assets/team.jpg" alt="Dr. Josh Resnick with his daughter, from the clinic's own website" /></div>
+        </div>
+        <div class="wrap sec">
+          <div class="split">
+            <div>
+              <span class="label">Our story</span>
+              <h2>We are people too</h2>
+              <p class="quote">"Tried and true techniques combined with cutting edge diagnostics are part of what we do, but we like to keep things personal."</p>
+              <ul class="ticks">
+                <li><span class="tick" aria-hidden="true">✓</span> Impressions without the putty or slime</li>
+                <li><span class="tick" aria-hidden="true">✓</span> Digital X-rays</li>
+                <li><span class="tick" aria-hidden="true">✓</span> Shorter appointments, shorter waits</li>
+              </ul>
+            </div>
+            <img class="big" src="assets/clinic.jpg" alt="Dental instruments laid out ready for treatment, from the clinic's own website" loading="lazy" />
+          </div>
+        </div>
+        <div class="wrap sec" style="padding-top: 8px;">
+          <div class="stats" aria-label="Patient numbers">
+            <div class="stat"><span class="v num">98%</span><span class="k">Patient satisfaction</span><span class="s">Patients who leave happy</span></div>
+            <div class="stat"><span class="v num">4.9</span><span class="k">Average rating</span><span class="s">361 Google reviews</span></div>
+            <div class="stat"><span class="v">Same-week</span><span class="k">Appointments</span><span class="s">New patients seen fast</span></div>
+          </div>
+        </div>
+        <div class="wrap sec" style="padding-top: 8px;">
+          <div class="values">
+            <div class="value-card"><h3>Personal, not corporate</h3><p>No two people are alike. We customize care to your wishes.</p></div>
+            <div class="value-card"><h3>Work, guaranteed</h3><p>"Quality work" is our promise, and we guarantee what we do.</p></div>
+            <div class="value-card"><h3>Honest, always</h3><p>Second opinions welcomed. Bring your X-rays.</p></div>
+          </div>
+          <div style="max-width:760px;margin-top:44px;">
+            <details class="faq">
+              <summary>Do you accept my insurance?</summary>
+              <p>We bill your insurer directly and help with claims and paperwork, so you know your benefits before treatment.</p>
+            </details>
+            <details class="faq">
+              <summary>What do I do in a dental emergency?</summary>
+              <p>Call 416-757-8977. We make every effort to see emergencies the same day. Rule #1: no pain.</p>
+            </details>
+            <details class="faq">
+              <summary>When should my child first see a dentist?</summary>
+              <p>As soon as the first teeth appear. Short, gentle, positive visits.</p>
+            </details>
+          </div>
+          <div class="hero-cta">
+            <button type="button" class="btn btn-teal" data-book>Book now</button>
+            <button type="button" class="btn btn-ghost" data-nav="dentist">Meet Dr. Josh →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SERVICES ================= -->
+      <section class="page" data-page="services">
+        <div class="wrap page-hero">
+          <span class="label">Services</span>
+          <h1>All branches of dentistry</h1>
+          <p>General, cosmetic and restorative care for the whole family.</p>
+          <div class="banner-img"><img src="assets/calla-tile-scan-tablet.webp" alt="A gloved hand reviewing a 3D dental scan on a tablet" /></div>
+        </div>
+        <div class="wrap sec">
+          <div class="blog-grid">
+            <article class="post" style="cursor:default;">
+              <div class="ph"><img src="assets/calla-tile-scan-tablet.webp" alt="A 3D dental scan on a tablet" loading="lazy" /></div>
+              <div class="body"><span class="tag">General</span><h3>General dentistry</h3><p>Exams, fillings and family care, infants to elderly.</p></div>
+            </article>
+            <article class="post" style="cursor:default;">
+              <div class="ph"><img src="assets/clinic.jpg" alt="Dental instruments ready for a cleaning" loading="lazy" /></div>
+              <div class="body"><span class="tag">Preventative</span><h3>Preventative care</h3><p>Check-ups and cleanings that keep small problems small.</p></div>
+            </article>
+            <article class="post" style="cursor:default;">
+              <div class="ph"><img src="assets/calla-model.webp" alt="A dental model showing an implant" loading="lazy" /></div>
+              <div class="body"><span class="tag">Implants</span><h3>Dental implants</h3><p>A fixed replacement for a missing tooth. Consultations are complimentary.</p></div>
+            </article>
+            <article class="post" style="cursor:default;">
+              <div class="ph"><img src="assets/calla-hero-room.webp" alt="A dental treatment room" loading="lazy" /></div>
+              <div class="body"><span class="tag">Emergency</span><h3>Emergency care</h3><p>In pain? We make every effort to see you the same day.</p></div>
+            </article>
+            <article class="post" style="cursor:default;">
+              <div class="ph"><img src="assets/calla-ba-after-4.webp" alt="A bright, even smile after cosmetic treatment" loading="lazy" /></div>
+              <div class="body"><span class="tag">Cosmetic</span><h3>Cosmetic dentistry</h3><p>Keep your smile looking its best, or build a new one.</p></div>
+            </article>
+            <article class="post" style="cursor:default;">
+              <div class="ph"><img src="assets/calla-ba-after-3.webp" alt="A bright white smile after whitening" loading="lazy" /></div>
+              <div class="body"><span class="tag">Whitening</span><h3>Teeth whitening</h3><p>Custom take-home trays, 5–15 minutes a day. In-office too.</p></div>
+            </article>
+            <article class="post" style="cursor:default;">
+              <div class="ph"><img src="assets/calla-scan.webp" alt="A digital 3D dental scan on a screen" loading="lazy" /></div>
+              <div class="body"><span class="tag">Orthodontics</span><h3>Orthodontics</h3><p>Braces, Invisalign and SureSmile clear aligners.</p></div>
+            </article>
+            <article class="post" style="cursor:default;">
+              <div class="ph"><img src="assets/calla-reception.webp" alt="A bright, calm clinic interior" loading="lazy" /></div>
+              <div class="body"><span class="tag">Comfort</span><h3>Nervous patients</h3><p>A TV in every room, and up to moderate sedation when needed.</p></div>
+            </article>
+          </div>
+          <div class="qa">
+            <span class="qa-cap">Services · quick answers</span>
+            <details class="qa-item"><summary>Do you take new patients?</summary><p>Yes, new patients are welcome. Call 416-757-8977 or use the booking form on the home page.</p></details>
+            <details class="qa-item"><summary>Are implant consultations free?</summary><p>Yes, implant consultations are complimentary.</p></details>
+            <details class="qa-item"><summary>Do you offer clear aligners?</summary><p>Yes, Invisalign and SureSmile clear aligners, as well as braces.</p></details>
+          </div>
+          <div class="hero-cta">
+            <button type="button" class="btn btn-teal" data-book>Book now</button>
+            <a class="btn btn-ghost" href="tel:+14167578977">Call 416-757-8977</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= OUR DENTIST ================= -->
+      <section class="page" data-page="dentist">
+        <div class="wrap page-hero">
+          <span class="label">Our dentist</span>
+          <h1>Meet Dr. Josh Resnick</h1>
+          <p>The dentist behind Dr Josh's Neighbourhood Dental.</p>
+        </div>
+        <div class="wrap sec">
+          <div class="split">
+            <img class="big" src="assets/team.jpg" alt="Dr. Josh Resnick with his daughter, from the clinic's own website" />
+            <div>
+              <span class="label">In his own words</span>
+              <h2>"Thanks for stopping by to visit!"</h2>
+              <p class="quote">"If you are looking for a dental team who puts the patient first, please look no further."</p>
+              <ul class="ticks">
+                <li><span class="tick" aria-hidden="true">✓</span> Families trusting Dr. Resnick for 12+ years</li>
+                <li><span class="tick" aria-hidden="true">✓</span> "Quality work" with a guarantee</li>
+                <li><span class="tick" aria-hidden="true">✓</span> Second opinions welcomed</li>
+                <li><span class="tick" aria-hidden="true">✓</span> Free consultation on larger cases</li>
+                <li><span class="tick" aria-hidden="true">✓</span> Digital X-rays, no-putty impressions</li>
+              </ul>
+              <div class="hero-cta">
+                <button type="button" class="btn btn-teal" data-book>Book with Dr. Josh</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="wrap sec" style="padding-top: 8px;">
+          <div class="sec-head">
+            <span class="label">The team around him</span>
+            <h2>One neighbourhood practice</h2>
+          </div>
+          <div class="team-grid">
+            <article class="member">
+              <img src="assets/team.jpg" alt="Dr. Josh Resnick with his daughter, from the clinic's own website" loading="lazy" />
+              <div class="who"><h3>Dr. Josh Resnick</h3><p>Dentist</p></div>
+            </article>
+            <article class="member">
+              <img src="assets/beach.jpg" alt="Dr. Josh Resnick smiling with his partner, from the clinic's own website" loading="lazy" />
+              <div class="who"><h3>Gail RDH</h3><p>Hygienist</p></div>
+            </article>
+            <article class="member">
+              <img src="assets/team.jpg" alt="Dr. Josh Resnick with his daughter, from the clinic's own website" loading="lazy" />
+              <div class="who"><h3>Helena RDH</h3><p>Hygienist</p></div>
+            </article>
+            <article class="member">
+              <img src="assets/beach.jpg" alt="Dr. Josh Resnick smiling with his partner, from the clinic's own website" loading="lazy" />
+              <div class="who"><h3>Tara</h3><p>Office Manager</p></div>
+            </article>
+            <article class="member">
+              <img src="assets/beach.jpg" alt="Dr. Josh Resnick smiling with his partner, from the clinic's own website" loading="lazy" />
+              <div class="who"><h3>Deslyn CDAII</h3><p>Dental Assistant</p></div>
+            </article>
+            <article class="member">
+              <img src="assets/team.jpg" alt="Dr. Josh Resnick with his daughter, from the clinic's own website" loading="lazy" />
+              <div class="who"><h3>Dina RDH</h3><p>Hygienist</p></div>
+            </article>
+            <article class="member">
+              <img src="assets/beach.jpg" alt="Dr. Josh Resnick smiling with his partner, from the clinic's own website" loading="lazy" />
+              <div class="who"><h3>Danica RDH</h3><p>Hygienist</p></div>
+            </article>
+            <article class="member">
+              <img src="assets/team.jpg" alt="Dr. Josh Resnick with his daughter, from the clinic's own website" loading="lazy" />
+              <div class="who"><h3>Shagufta</h3><p>Manager</p></div>
+            </article>
+          </div>
+          <div class="qa">
+            <span class="qa-cap">Team · quick answers</span>
+            <details class="qa-item"><summary>Who leads my care?</summary><p>Dr. Josh Resnick, supported by hygienists Gail, Helena, Dina and Danica.</p></details>
+            <details class="qa-item"><summary>Can my whole family come to one practice?</summary><p>Yes. Complete family care, from infants to elderly.</p></details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PRICING ================= -->
+      <section class="page" data-page="pricing">
+        <div class="wrap page-hero">
+          <span class="label">Pricing</span>
+          <h1>Clear prices, no surprises</h1>
+          <p>DrJ doesn't publish its own price list. Your exact quote comes after your exam, in writing. Guide figures below, so you can plan.</p>
+        </div>
+        <div class="wrap sec">
+          <div class="price-grid">
+            <article class="price-card">
+              <span class="pop">Complimentary</span>
+              <h3>Implant consultations</h3>
+              <span class="free">Free</span>
+              <p>Implant consultations are complimentary. X-rays are needed to plan a case, and we explain every step first.</p>
+            </article>
+            <article class="price-card">
+              <h3>Cosmetic consultations</h3>
+              <span class="free">Often free</span>
+              <p>Cosmetic consultations are often added to your next cleaning free of charge. Just ask.</p>
+            </article>
+            <article class="price-card">
+              <h3>Larger cases</h3>
+              <span class="free">Free consultation</span>
+              <p>Free consultation on all larger cases, and second opinions are welcomed. Bring your X-rays.</p>
+            </article>
+          </div>
+        </div>
+        <div class="wrap sec" style="padding-top: 8px;">
+          <span class="guide-label">Toronto guide prices (ODA 2026) · guide figures only, not the clinic's own price list</span>
+          <div class="price-layout">
+            <div class="plan-card">
+              <h3>Paying for care, made simple</h3>
+              <p>No surprises: your plan and its cost are given in writing before treatment.</p>
+              <ul>
+                <li>Direct billing to your insurer</li>
+                <li>Flexible payment options</li>
+                <li>Help with claims and paperwork</li>
+                <li>"Quality work" with a guarantee</li>
+              </ul>
+              <a class="btn btn-ink" href="tel:+14167578977">Call 416-757-8977</a>
+            </div>
+            <div>
+              <table class="price-table">
+                <thead><tr><th scope="col">Popular treatments</th><th scope="col" class="p">Guide price</th></tr></thead>
+                <tbody>
+                  <tr><td>New patient exam + X-rays</td><td class="p">from $340</td></tr>
+                  <tr><td>Hygiene cleaning</td><td class="p">from $240</td></tr>
+                  <tr><td>Tooth-coloured filling</td><td class="p">$210–$500</td></tr>
+                  <tr><td>In-office whitening</td><td class="p">from $550</td></tr>
+                  <tr><td>Take-home whitening trays</td><td class="p">$350</td></tr>
+                  <tr><td>Single implant</td><td class="p">from $5,000</td></tr>
+                  <tr><td>Invisalign</td><td class="p">$7,000–$10,000</td></tr>
+                  <tr><td>Root canal (molar)</td><td class="p">$1,417–$1,579</td></tr>
+                </tbody>
+              </table>
+              <p class="fine">Guide figures only, from the 2026 Ontario Dental Association Suggested Fee Guide. Your exact quote comes after your exam, in writing.</p>
+            </div>
+          </div>
+          <div class="qa">
+            <span class="qa-cap">Pricing · quick answers</span>
+            <details class="qa-item"><summary>Are these DrJ's own prices?</summary><p>No. They are Toronto guide figures from the ODA 2026 fee guide. Your exact quote comes after your exam, in writing.</p></details>
+            <details class="qa-item"><summary>Which consultations are free?</summary><p>Implant consultations are complimentary, larger cases get a free consultation, and cosmetic consults are often free with a cleaning.</p></details>
+            <details class="qa-item"><summary>Do you bill my insurance directly?</summary><p>Yes, direct billing, with flexible payment options and help with claims and paperwork.</p></details>
+          </div>
+          <div class="hero-cta">
+            <button type="button" class="btn btn-teal" data-book>Book a free consult</button>
+            <a class="btn btn-ghost" href="tel:+14167578977">Call 416-757-8977</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= BLOG ================= -->
+      <section class="page" data-page="blog">
+        <div class="wrap page-hero">
+          <span class="label">Blog</span>
+          <h1>Notes from the neighbourhood</h1>
+          <p>Short reads, written from the questions patients ask us. Tap any story to read it in full.</p>
+          <div class="banner-img"><img src="assets/calla-reception.webp" alt="A bright, calm clinic interior" /></div>
+        </div>
+        <div class="wrap sec">
+          <div class="blog-grid" id="blogGrid"></div>
+        </div>
+      </section>
+
+      <!-- ================= BLOG ARTICLE ================= -->
+      <section class="page" data-page="article">
+        <div class="wrap sec">
+          <div class="article-wrap">
+            <button type="button" class="back-link" data-nav="blog">← Back to all stories</button>
+            <div style="margin-top:14px;"><span class="tag" id="artTag">Good to know</span></div>
+            <h1 id="artTitle" style="margin-top:14px;">Article</h1>
+            <div class="hero-img"><img id="artImg" src="assets/calla-hero-room.webp" alt="" /></div>
+            <div class="article-body" id="artBody"></div>
+            <div class="hero-cta">
+              <button type="button" class="btn btn-teal" data-book>Book a visit</button>
+              <a class="btn btn-ghost" href="tel:+14167578977">Call 416-757-8977</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <div class="foot">
+          <div>
+            <div class="flogo">
+              <img src="assets/logo.jpg" alt="Dr Josh's Neighbourhood Dental logo mark" />
+              <span><span class="bname">DrJ</span><span class="bsub">Dr Josh's Neighbourhood Dental</span></span>
+            </div>
+            <p style="margin-top:14px;max-width:24em;">Your personalized dental experience, at 18 Wynford Drive, Suite 309, Toronto.</p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <ul>
+              <li><button type="button" data-nav="home">Home</button></li>
+              <li><button type="button" data-nav="about">About</button></li>
+              <li><button type="button" data-nav="services">Services</button></li>
+              <li><button type="button" data-nav="dentist">Our dentist</button></li>
+              <li><button type="button" data-nav="pricing">Pricing</button></li>
+              <li><button type="button" data-nav="blog">Blog</button></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <a href="tel:+14167578977">Call 416-757-8977</a>
+            <a href="mailto:info@drjosh.ca">info@drjosh.ca</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=18+Wynford+Drive+Suite+309+Toronto+ON+M3C+3S2" target="_blank" rel="noopener">18 Wynford Drive, Suite 309, Toronto, ON M3C 3S2</a>
+            <p>Mon–Wed 9–5 · Thu 9–6 · Fri–Sat 9–5 · Sun closed<br /><span style="font-size:13px;">Hours as listed in directories, to confirm.</span></p>
+          </div>
+        </div>
+        <div class="foot-base">
+          <span>© Dr Josh's Neighbourhood Dental</span>
+          <span>18 Wynford Drive, Suite 309, Toronto</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        "use strict";
+
+        /* ——— Reviews marquee: the clinic's original named five-star reviews ——— */
+        var REVIEWS = [
+          { name: "Max Vo", meta: "Patient for over 12 years", text: "\"I have entrusted my family's dental health to Dr. Resnick for over 12 years. He is kind, caring and thorough. His staff are pleasant and professional. I highly recommend this dental practice.\"" },
+          { name: "Amanda Kolhatkar", meta: "Nervous patient · mum of two", text: "\"I am a bit of a nervous nelly at the dentist, but he makes you feel completely at ease. I had been taking my 2 small kids to a pediatric specialist — I am going to bring them to Dr. Resnick now.\"" },
+          { name: "David Resnick", meta: "Google review", text: "\"Friendly, excellent service. Quality dental work, which is hard to find these days.\"" },
+          { name: "Nim-che-che Sadawara", meta: "Google review", text: "\"Doctor Resnick has been quite nice to both my wife and I. He has been gentle, professional, kind, and understanding. If only other dentists were as good as him.\"" },
+          { name: "Alexis Leino", meta: "Patient for 13 years", text: "\"I've been going to Dr. Josh for 13 years, and I wouldn't go anywhere else. Gail, the hygienist, is amazing.\"" },
+          { name: "Kyle Allen", meta: "Four extractions", text: "\"I had four extractions done. Very caring team — and no pain after.\"" },
+          { name: "Ada Comparan", meta: "Google review", text: "" },
+          { name: "Sarah Resnick", meta: "Family patient", text: "\"Amazing with kids. Our whole family is looked after here.\"" }
+        ];
+        function initials(name) {
+          return name.split(" ").map(function (w) { return w.charAt(0); }).slice(0, 2).join("").toUpperCase();
+        }
+        function revCard(r) {
+          return '<article class="rcard"><span class="stars" role="img" aria-label="Rated 5 out of 5 stars">★★★★★</span>' + (r.text ? '<p>' + r.text + '</p>' : '') +
+            '<div class="who"><span class="ini" aria-hidden="true">' + initials(r.name) + '</span><span><strong>' + r.name + '</strong><span>' + r.meta + '</span></span></div></article>';
+        }
+        function fillRow(id, list) {
+          var el = document.getElementById(id);
+          if (!el) return;
+          var html = list.map(revCard).join("");
+          el.innerHTML = html + html;
+        }
+        fillRow("revRow1", REVIEWS.slice(0, 4));
+        fillRow("revRow2", REVIEWS.slice(4, 8));
+
+        /* ——— Blog: full short articles, verified DrJ facts only ——— */
+        var POSTS = [
+          {
+            tag: "First visits", title: "What to expect at your first visit",
+            img: "assets/calla-hero-room.webp", alt: "A dental treatment room with a TV screen",
+            excerpt: "A relaxed check-up, digital X-rays, and a written plan before anything else.",
+            body: [
+              "Your first visit starts with a relaxed check-up. We look at your teeth and gums, take digital X-rays, and talk through anything that has been bothering you, with no rush and no pressure.",
+              "Impressions, when we need them, are taken without the putty. No slime and no gagging, just a cleaner, quicker way to record your teeth, and every room has a TV to help you relax while we work.",
+              "Before any treatment begins, you get a written plan and a written cost. You will know what we recommend, why we recommend it, and what it will cost, in writing, on the day.",
+              "New patients are welcome. To book, call 416-757-8977, email info@drjosh.ca, or use the booking form on our home page and tap the teeth that need care."
+            ]
+          },
+          {
+            tag: "Whitening", title: "Whitening at home: the 5–15 minute tray",
+            img: "assets/calla-ba-after-3.webp", alt: "A bright white smile after whitening",
+            excerpt: "Our favourite whitening system is a custom tray you wear for just minutes a day.",
+            body: [
+              "Our favourite way to whiten is a custom tray made to fit your teeth. Because the tray is made for you, the whitening gel sits evenly on every tooth instead of slipping around like a one-size strip.",
+              "The routine is short: you wear the tray for just 5 to 15 minutes a day. That small daily habit is what makes the take-home system so easy to keep up with, at home, on your own schedule.",
+              "We measure your shade before and after using the VITA shade guide, the same 16 shades you can try in the shade finder on our home page, so you can see the change in real numbers, not just in the mirror.",
+              "Prefer to whiten in the chair? In-office whitening is available too, and cosmetic consultations are often free when added to a cleaning. Ask us which option suits your teeth."
+            ]
+          },
+          {
+            tag: "Emergency care", title: "In pain? Rule #1: No Pain",
+            img: "assets/clinic.jpg", alt: "Dental instruments ready for treatment",
+            excerpt: "Toothache, a chipped tooth or a lost crown: call us, and we will make every effort to see you the same day.",
+            body: [
+              "At DrJ, Rule #1 is simple: no pain. If a tooth is hurting, that comes first, before anything else on the schedule.",
+              "Call 416-757-8977 as soon as you can. For toothache, a chipped tooth or a lost crown, we make every effort to see you the same day, because dental pain rarely fixes itself and usually gets worse when it is left.",
+              "When you arrive, we find the cause first. Sometimes that means testing the tooth before deciding anything, so treatment is based on what the tooth actually needs, not on a guess.",
+              "If the pain starts outside opening hours, call the office number and we will get you booked into the earliest slot we can. Do not wait it out in pain."
+            ]
+          },
+          {
+            tag: "Family", title: "Bringing the whole family: infants to elderly",
+            img: "assets/team.jpg", alt: "Dr. Josh Resnick with his daughter",
+            excerpt: "One neighbourhood practice for every age, from a baby's first teeth to grandparents.",
+            body: [
+              "DrJ looks after the whole family under one roof, from infants to elderly. Many of our families have trusted Dr. Resnick for over 12 years, and some patients have been coming for 13 years.",
+              "For little ones, the first visit should happen as soon as the first teeth appear. Early visits stay short, gentle and positive, so the dentist feels like a normal, friendly place from the very start.",
+              "For nervous patients of any age, every room has a TV for distraction, and we offer up to moderate sedation for longer procedures when it is needed.",
+              "One practice for everyone means one place for records, reminders and check-ups every six months. Book the family in by phone on 416-757-8977 or with the form on our home page."
+            ]
+          }
+        ];
+        var blogGrid = document.getElementById("blogGrid");
+        POSTS.forEach(function (p, i) {
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "post";
+          b.innerHTML = '<span class="ph"><img src="' + p.img + '" alt="" loading="lazy" /></span>' +
+            '<span class="body"><span class="tag">' + p.tag + '</span><h3>' + p.title + '</h3><p>' + p.excerpt + '</p><span class="read">Read the story →</span></span>';
+          b.setAttribute("aria-label", "Read: " + p.title);
+          b.addEventListener("click", function () { openArticle(i); });
+          blogGrid.appendChild(b);
+        });
+        function openArticle(i) {
+          var p = POSTS[i];
+          document.getElementById("artTag").textContent = p.tag;
+          document.getElementById("artTitle").textContent = p.title;
+          var img = document.getElementById("artImg");
+          img.setAttribute("src", p.img);
+          img.setAttribute("alt", p.alt);
+          document.getElementById("artBody").innerHTML = p.body.map(function (para) { return "<p>" + para + "</p>"; }).join("");
+          goTo("article");
+        }
+
+        /* ——— SPA navigation ——— */
+        var pages = document.querySelectorAll(".page");
+        var mainNav = document.getElementById("mainNav");
+        var menuBtn = document.getElementById("menuBtn");
+        function goTo(name, anchor) {
+          var found = false;
+          pages.forEach(function (p) {
+            var on = p.getAttribute("data-page") === name;
+            p.classList.toggle("active", on);
+            if (on) found = true;
+          });
+          if (!found) name = "home";
+          var navName = name === "article" ? "blog" : name;
+          document.querySelectorAll("nav.main button").forEach(function (b) {
+            if (b.getAttribute("data-nav") === navName) b.setAttribute("aria-current", "page");
+            else b.removeAttribute("aria-current");
+          });
+          mainNav.classList.remove("open");
+          menuBtn.setAttribute("aria-expanded", "false");
+          if (history.replaceState) history.replaceState(null, "", "#" + name);
+          if (anchor) {
+            var t = document.getElementById(anchor);
+            if (t) { t.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
+          }
+          window.scrollTo(0, 0);
+          observeReveals();
+          observeSteps();
+          observeTeeth();
+        }
+        document.querySelectorAll("[data-nav]").forEach(function (b) {
+          b.addEventListener("click", function (e) {
+            e.preventDefault();
+            goTo(b.getAttribute("data-nav"));
+          });
+        });
+        menuBtn.addEventListener("click", function () {
+          var open = mainNav.classList.toggle("open");
+          menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape") {
+            mainNav.classList.remove("open");
+            menuBtn.setAttribute("aria-expanded", "false");
+          }
+        });
+
+        /* ——— Booking shortcuts ——— */
+        function goBook() {
+          goTo("home");
+          setTimeout(function () {
+            var t = document.getElementById("book");
+            if (t) t.scrollIntoView({ behavior: "smooth", block: "start" });
+          }, 60);
+        }
+        document.querySelectorAll("[data-book]").forEach(function (b) {
+          b.addEventListener("click", function (e) { e.preventDefault(); goBook(); });
+        });
+
+        /* ——— Hero slot chips: carry the picked time into the booking date note ——— */
+        var pickedSlot = "";
+        document.querySelectorAll(".slot").forEach(function (s) {
+          s.addEventListener("click", function () {
+            var on = s.getAttribute("aria-pressed") === "true";
+            document.querySelectorAll(".slot").forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
+            s.setAttribute("aria-pressed", on ? "false" : "true");
+            pickedSlot = on ? "" : "Tomorrow " + s.textContent.trim();
+          });
+        });
+
+        /* ——— Scroll reveal ——— */
+        var io = null;
+        if ("IntersectionObserver" in window) {
+          io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (en) {
+              if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+            });
+          }, { threshold: 0.1 });
+        }
+        function observeReveals() {
+          document.querySelectorAll(".rv:not(.in)").forEach(function (el) {
+            if (io) io.observe(el); else el.classList.add("in");
+          });
+        }
+        observeReveals();
+
+        /* ——— Process: animate steps in sequence ——— */
+        var stepsRow = document.getElementById("stepsRow");
+        var stepsIO = null;
+        if ("IntersectionObserver" in window && stepsRow) {
+          stepsIO = new IntersectionObserver(function (entries) {
+            entries.forEach(function (en) {
+              if (en.isIntersecting) { stepsRow.classList.add("in"); stepsIO.unobserve(stepsRow); }
+            });
+          }, { threshold: 0.25 });
+        }
+        function observeSteps() {
+          if (!stepsRow || stepsRow.classList.contains("in")) return;
+          if (stepsIO) stepsIO.observe(stepsRow); else stepsRow.classList.add("in");
+        }
+        observeSteps();
+
+        /* ——— Hero story carousel ——— */
+        var story = document.getElementById("story");
+        if (story) {
+          var slides = story.querySelectorAll(".story-slide");
+          var fills = story.querySelectorAll(".story-bars .seg i");
+          var DUR = 4500, STEP = 100;
+          var cur = 0, prog = 0, holding = false, dragged = false;
+          var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          function show(i) {
+            cur = (i + slides.length) % slides.length;
+            slides.forEach(function (s, k) { s.classList.toggle("on", k === cur); });
+            fills.forEach(function (f, k) { f.style.width = k < cur ? "100%" : "0%"; });
+            prog = 0;
+          }
+          function tick() {
+            if (holding || document.hidden) return;
+            if (!story.closest(".page").classList.contains("active")) return;
+            prog += 100 / (DUR / STEP);
+            if (prog >= 100) { show(cur + 1); return; }
+            if (fills[cur]) fills[cur].style.width = prog + "%";
+          }
+          if (!reduced && slides.length > 1) setInterval(tick, STEP);
+          show(0);
+          document.getElementById("storyNext").addEventListener("click", function () { if (!dragged) show(cur + 1); });
+          document.getElementById("storyPrev").addEventListener("click", function () { if (!dragged) show(cur - 1); });
+          var startX = null;
+          story.addEventListener("pointerdown", function (e) { startX = e.clientX; holding = true; dragged = false; });
+          window.addEventListener("pointerup", function (e) {
+            if (startX === null) return;
+            var dx = e.clientX - startX;
+            if (Math.abs(dx) > 45) { show(cur + (dx < 0 ? 1 : -1)); dragged = true; setTimeout(function () { dragged = false; }, 60); }
+            startX = null; holding = false;
+          });
+          story.addEventListener("pointercancel", function () { startX = null; holding = false; });
+          story.addEventListener("mouseenter", function () { holding = true; });
+          story.addEventListener("mouseleave", function () { if (startX === null) holding = false; });
+          story.addEventListener("keydown", function (e) {
+            if (e.key === "ArrowRight") show(cur + 1);
+            if (e.key === "ArrowLeft") show(cur - 1);
+          });
+        }
+
+        /* ——— Services accordion + image swap ——— */
+        var svcImg = document.getElementById("svcImg");
+        var svcCap = document.getElementById("svcCap");
+        document.querySelectorAll(".svc-row").forEach(function (row) {
+          var btn = row.querySelector("button");
+          btn.addEventListener("click", function () {
+            var wasOpen = row.classList.contains("open");
+            document.querySelectorAll(".svc-row").forEach(function (r) {
+              r.classList.remove("open");
+              r.querySelector("button").setAttribute("aria-expanded", "false");
+            });
+            if (!wasOpen) {
+              row.classList.add("open");
+              btn.setAttribute("aria-expanded", "true");
+              var src = row.getAttribute("data-img");
+              if (svcImg && src && svcImg.getAttribute("src") !== src) {
+                svcImg.classList.add("swap");
+                setTimeout(function () {
+                  svcImg.setAttribute("src", src);
+                  svcImg.classList.remove("swap");
+                }, 240);
+              }
+              if (svcCap) svcCap.innerHTML = row.getAttribute("data-cap") || "";
+            }
+          });
+        });
+
+        /* ——— Before & after sliders ——— */
+        document.querySelectorAll("[data-ba]").forEach(function (ba) {
+          var range = ba.querySelector('input[type="range"]');
+          var wrap = ba.querySelector(".after-wrap");
+          var handle = ba.querySelector(".handle");
+          var afterImg = wrap.querySelector("img");
+          function setPos(v) {
+            wrap.style.width = v + "%";
+            afterImg.style.width = ba.offsetWidth + "px";
+            handle.style.left = v + "%";
+          }
+          function sync() { setPos(parseFloat(range.value)); }
+          range.addEventListener("input", sync);
+          window.addEventListener("resize", sync);
+          sync();
+        });
+
+        /* ——— Shade finder: 16 VITA tabs in ONE row, lightest → darkest ——— */
+        var SHADES = [
+          ["B1", "#F6F1DE"], ["A1", "#F2EBD2"], ["B2", "#EFE6C6"], ["D2", "#ECDFBB"],
+          ["A2", "#E9D9AE"], ["C1", "#E6D5A9"], ["C2", "#E2CDA0"], ["D4", "#DEC795"],
+          ["A3", "#DABD87"], ["D3", "#D5B478"], ["B3", "#D0AC6D"], ["A3.5", "#C9A35F"],
+          ["B4", "#C29A55"], ["C3", "#BB924E"], ["A4", "#B28A46"], ["C4", "#A87F3E"]
+        ];
+        var grid = document.getElementById("shadeGrid");
+        var nowEl = document.getElementById("shadeNow");
+        var goalEl = document.getElementById("shadeGoal");
+        function setShade(i, btn) {
+          grid.querySelectorAll(".shade-tab").forEach(function (t) { t.setAttribute("aria-pressed", "false"); });
+          if (btn) btn.setAttribute("aria-pressed", "true");
+          nowEl.textContent = SHADES[i][0];
+          goalEl.textContent = SHADES[Math.max(0, i - 6)][0];
+        }
+        if (grid) {
+          SHADES.forEach(function (s, i) {
+            var b = document.createElement("button");
+            b.type = "button";
+            b.className = "shade-tab";
+            b.setAttribute("aria-pressed", i === 8 ? "true" : "false");
+            b.setAttribute("aria-label", "Shade " + s[0]);
+            b.innerHTML = '<span class="sw" style="background:' + s[1] + '"></span><span class="lab">' + s[0] + "</span>";
+            b.addEventListener("click", function () { setShade(i, b); });
+            grid.appendChild(b);
+          });
+          setShade(8, grid.children[8]);
+        }
+
+        /* ——— Tooth selector: upper 1–16, lower 32–17 ——— */
+        var pickedTeeth = [];
+        var pickedTreatment = "";
+        function buildTeeth(elId, numbers, lower) {
+          var el = document.getElementById(elId);
+          if (!el) return;
+          numbers.forEach(function (n, i) {
+            var b = document.createElement("button");
+            b.type = "button";
+            b.className = "tooth" + (lower ? " lower" : "");
+            b.setAttribute("aria-pressed", "false");
+            b.setAttribute("aria-label", (lower ? "Lower" : "Upper") + " tooth " + n);
+            b.style.transitionDelay = (i * 35) + "ms, " + (i * 35) + "ms";
+            b.innerHTML = '<span class="shape"></span><span class="n">' + n + "</span>";
+            b.addEventListener("click", function () {
+              var on = b.getAttribute("aria-pressed") === "true";
+              b.setAttribute("aria-pressed", on ? "false" : "true");
+              if (on) pickedTeeth = pickedTeeth.filter(function (x) { return x !== n; });
+              else pickedTeeth.push(n);
+              pickedTeeth.sort(function (a, c) { return a - c; });
+              updatePicked();
+            });
+            el.appendChild(b);
+          });
+        }
+        function updatePicked() {
+          var box = document.getElementById("teethPicked");
+          if (!box) return;
+          if (!pickedTeeth.length) {
+            box.textContent = "No teeth selected yet — that's fine, we'll check everything at your visit.";
+            return;
+          }
+          box.innerHTML = "Teeth selected: <strong>" + pickedTeeth.join(", ") + "</strong> — we'll start there.";
+        }
+        buildTeeth("upperTeeth", [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16], false);
+        buildTeeth("lowerTeeth", [32, 31, 30, 29, 28, 27, 26, 25, 24, 23, 22, 21, 20, 19, 18, 17], true);
+
+        var teethBox = document.getElementById("teethBox");
+        var teethIO = null;
+        if ("IntersectionObserver" in window && teethBox) {
+          teethIO = new IntersectionObserver(function (entries) {
+            entries.forEach(function (en) {
+              if (en.isIntersecting) { teethBox.classList.add("teeth-in"); teethIO.unobserve(teethBox); }
+            });
+          }, { threshold: 0.2 });
+        }
+        function observeTeeth() {
+          if (!teethBox || teethBox.classList.contains("teeth-in")) return;
+          if (teethIO) teethIO.observe(teethBox); else teethBox.classList.add("teeth-in");
+        }
+        observeTeeth();
+
+        /* ——— Treatment selector ——— */
+        document.querySelectorAll("#treatRow .treat").forEach(function (t) {
+          t.addEventListener("click", function () {
+            var on = t.getAttribute("aria-pressed") === "true";
+            document.querySelectorAll("#treatRow .treat").forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
+            t.setAttribute("aria-pressed", on ? "false" : "true");
+            pickedTreatment = on ? "" : t.textContent.trim();
+          });
+        });
+
+        /* ——— Booking form ——— */
+        var form = document.getElementById("bookForm");
+        var err = document.getElementById("formErr");
+        var confirmBox = document.getElementById("bookConfirm");
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var name = form.elements["name"].value.trim();
+          var phone = form.elements["phone"].value.trim();
+          var date = form.elements["date"].value;
+          if (!name || !phone) {
+            err.textContent = "Please add your name and a phone number so we can confirm.";
+            err.style.display = "block";
+            return;
+          }
+          err.style.display = "none";
+          document.getElementById("confirmName").textContent = name.split(" ")[0];
+          var bits = [];
+          if (pickedTreatment) bits.push(pickedTreatment);
+          if (pickedTeeth.length) bits.push("teeth " + pickedTeeth.join(", "));
+          if (pickedSlot) bits.push("preferred " + pickedSlot);
+          else if (date) bits.push("preferred date " + date);
+          document.getElementById("confirmSummary").textContent =
+            (bits.length ? "Your request: " + bits.join(" · ") + ". " : "") +
+            "Send it to the office by email below, or call 416-757-8977 and we'll book you in right away.";
+          var lines = [
+            "Appointment request for DrJ — Dr Josh's Neighbourhood Dental",
+            "",
+            "Name: " + name,
+            "Phone: " + phone,
+            "Treatment: " + (pickedTreatment || "—"),
+            "Teeth selected: " + (pickedTeeth.length ? pickedTeeth.join(", ") : "—"),
+            "Preferred time: " + (pickedSlot || date || "—")
+          ];
+          var mail = document.getElementById("confirmMail");
+          mail.href = "mailto:info@drjosh.ca?subject=" +
+            encodeURIComponent("Appointment request — " + name) +
+            "&body=" + encodeURIComponent(lines.join("\n"));
+          confirmBox.classList.add("show");
+          confirmBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        });
+
+        /* ——— Deep link on load ——— */
+        var startPage = (location.hash || "#home").slice(1);
+        if (["home", "about", "services", "dentist", "pricing", "blog"].indexOf(startPage) >= 0 && startPage !== "home") {
+          goTo(startPage);
+        }
+      })();
+    </script>
+  </body>
+</html>
