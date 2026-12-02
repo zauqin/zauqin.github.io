@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>Coach Leo Arabelo — Online Fitness Coach, Perth | TEAM LAS</title>
+    <meta name="description" content="Coach Leo Arabelo is a Perth online fitness coach helping career-driven 25–35 year olds improve their energy, burn fat and build their dream physique. Home of TEAM LAS and the Beginner HYROX Foundation Workout." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+    <style>
+      :root{
+        --bg:#ffffff;
+        --paper:#f6f8f3;
+        --paper2:#eef3e9;
+        --ink:#101208;
+        --ink2:#3c4038;
+        --muted:#61665c;
+        --line:#e3e7dc;
+        --green:#1fd660;
+        --green-deep:#0a7a33;
+        --green-soft:#e4fbe9;
+        --black:#0b0c07;
+        --radius:18px;
+        --head:'Oswald',sans-serif;
+        --body:'Barlow',sans-serif;
+      }
+      html{scroll-behavior:smooth}
+      body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+      h1,h2,h3,h4,p,ul,ol,figure,blockquote{margin:0}
+      ul,ol{padding:0;list-style:none}
+      img{display:block;max-width:100%}
+      a{color:inherit}
+      button{font-family:inherit;cursor:pointer}
+      button,[role="button"],select,summary,input,textarea{min-height:2.25rem}
+      :focus-visible{outline:3px solid var(--green-deep);outline-offset:2px;border-radius:4px}
+      .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+      .osw{font-family:var(--head)}
+
+      /* ---------- header ---------- */
+      header.site{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+      .header-in{display:flex;align-items:center;gap:14px;max-width:1180px;margin:0 auto;padding:10px 20px}
+      .brand{display:flex;align-items:center;gap:11px;text-decoration:none;min-height:44px}
+      .brand .ring{width:44px;height:44px;border-radius:50%;background:var(--green);border:3px solid var(--black);overflow:hidden;flex:none}
+      .brand .ring img{width:100%;height:100%;object-fit:cover}
+      .brand .bt{line-height:1.05}
+      .brand .bt b{font-family:var(--head);font-weight:600;font-size:19px;letter-spacing:.04em;text-transform:uppercase;display:block}
+      .brand .bt span{font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--green-deep)}
+      nav.main{margin-left:auto;display:flex;align-items:center;gap:4px}
+      nav.main button.navlink{background:none;border:0;padding:10px 12px;font-size:15.5px;font-weight:600;color:var(--ink2);border-radius:99px;min-height:44px}
+      nav.main button.navlink:hover{color:var(--ink);background:var(--paper)}
+      nav.main button.navlink.on{color:var(--ink);background:var(--green-soft)}
+      .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:99px;border:2px solid var(--black);padding:11px 22px;font-weight:700;font-size:16px;text-decoration:none;min-height:48px;transition:transform .15s ease,background .15s ease,color .15s ease;background:#fff;color:var(--ink)}
+      .btn:hover{transform:translateY(-1px)}
+      .btn.black{background:var(--black);color:#fff}
+      .btn.black:hover{background:#23251c}
+      .btn.green{background:var(--green);border-color:var(--black);color:var(--black)}
+      .btn.green:hover{background:#4be37e}
+      .btn.small{padding:8px 18px;min-height:44px;font-size:15px}
+      .apply-btn{margin-left:8px}
+      .burger{display:none;margin-left:auto;background:#fff;border:2px solid var(--black);border-radius:12px;width:48px;height:48px;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+      .burger i{display:block;width:20px;height:2.5px;background:var(--black);border-radius:2px}
+      .mobile-menu{display:none;border-top:1px solid var(--line);background:#fff;padding:10px 20px 16px}
+      .mobile-menu.open{display:block}
+      .mobile-menu button{display:flex;width:100%;align-items:center;justify-content:space-between;background:none;border:0;border-bottom:1px solid var(--line);padding:14px 4px;font-size:17px;font-weight:600;min-height:52px;text-align:left}
+      .mobile-menu button:last-of-type{border-bottom:0}
+      .mobile-menu .btn{width:100%;margin-top:8px}
+
+      /* ---------- generic sections ---------- */
+      section{padding:64px 0}
+      .sec-head{max-width:720px;margin-bottom:34px}
+      .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+      .tag{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--green-deep);margin-bottom:14px}
+      .tag::before{content:"";width:9px;height:9px;background:var(--green);border:2px solid var(--black);border-radius:2px;flex:none}
+      .sec-head.center .tag::after{content:"";width:9px;height:9px;background:var(--green);border:2px solid var(--black);border-radius:2px;flex:none}
+      h1,h2,h3{font-family:var(--head);text-transform:uppercase;line-height:1.04;font-weight:600}
+      h2{font-size:clamp(30px,4.4vw,46px);letter-spacing:.01em}
+      h2 .hl,h1 .hl{background:var(--green);padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+      .lede{color:var(--ink2);font-size:18.5px;margin-top:14px}
+      .paper{background:var(--paper)}
+      .greenband{background:var(--green)}
+
+      /* ---------- hero ---------- */
+      .hero{padding:52px 0 60px;overflow:hidden}
+      .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+      .hero h1{font-size:clamp(46px,7.2vw,84px);font-weight:700;letter-spacing:.005em}
+      .hero .lede{max-width:520px}
+      .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+      .hero-meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;color:var(--muted);font-size:15px;font-weight:600}
+      .hero-meta b{color:var(--ink)}
+      .medallion{position:relative;justify-self:center;width:min(400px,86vw);aspect-ratio:1}
+      .medallion .disc{position:absolute;inset:0;border-radius:50%;background:var(--green)}
+      .medallion .ringline{position:absolute;inset:9%;border-radius:50%;border:clamp(14px,3.4vw,26px) solid var(--black)}
+      .medallion img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:50%;image-rendering:auto}
+      .medallion .orbit{position:absolute;border-radius:99px;background:#fff;border:2px solid var(--black);padding:8px 14px;font-family:var(--head);font-size:13.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;box-shadow:4px 4px 0 var(--black);white-space:nowrap}
+      .medallion .o1{top:6%;left:-4%}
+      .medallion .o2{bottom:14%;right:-6%}
+      .medallion .o3{bottom:-3%;left:8%}
+      .medallion .orbit em{font-style:normal;color:var(--green-deep)}
+
+      /* ---------- marquee ---------- */
+      .marquee{border-top:2px solid var(--black);border-bottom:2px solid var(--black);background:#fff;overflow:hidden;padding:12px 0}
+      .marquee-track{display:flex;gap:0;width:max-content;animation:scrollx 30s linear infinite}
+      .marquee-track span{font-family:var(--head);font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:16px;padding:0 18px;white-space:nowrap}
+      .marquee-track span i{font-style:normal;color:var(--green-deep);padding-right:36px}
+      @keyframes scrollx{to{transform:translateX(-50%)}}
+      @media (prefers-reduced-motion:reduce){.marquee-track{animation:none}}
+
+      /* ---------- workout card / stations ---------- */
+      .station-list{border:2px solid var(--black);border-radius:var(--radius);overflow:hidden;background:#fff}
+      .station{display:flex;align-items:center;gap:16px;padding:16px 20px;border-bottom:1px solid var(--line)}
+      .station:last-child{border-bottom:0}
+      .station .no{font-family:var(--head);font-weight:700;font-size:15px;background:var(--black);color:#fff;border-radius:10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;flex:none}
+      .station .mv{font-family:var(--head);font-size:20px;font-weight:600;text-transform:uppercase;letter-spacing:.02em}
+      .station .dose{margin-left:auto;font-family:var(--head);font-size:20px;font-weight:600;color:var(--green-deep);white-space:nowrap}
+      .station .note{color:var(--muted);font-size:14.5px}
+      .workout-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:start}
+      .note-card{border:1px solid var(--line);border-radius:var(--radius);padding:26px;background:#fff}
+      .note-card h3{font-size:22px;margin-bottom:10px}
+      .note-card p{color:var(--ink2)}
+      .note-card p+p{margin-top:10px}
+      .src-line{margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);font-size:14.5px;color:var(--muted)}
+      .src-line a{color:var(--green-deep);font-weight:700}
+
+      /* ---------- path cards ---------- */
+      .paths{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+      .path-card{border:1px solid var(--line);border-radius:var(--radius);background:#fff;padding:24px 22px;text-align:left;width:100%;display:flex;flex-direction:column;gap:10px;transition:border-color .15s ease,transform .15s ease}
+      .path-card:hover{border-color:var(--black);transform:translateY(-2px)}
+      .path-card .pn{font-family:var(--head);font-size:14px;font-weight:700;color:var(--green-deep);letter-spacing:.1em}
+      .path-card h3{font-size:23px}
+      .path-card p{color:var(--ink2);font-size:15.5px;flex:1}
+      .path-card .go{font-weight:700;font-size:15px;color:var(--ink)}
+      .path-card .go::after{content:" →"}
+
+      /* ---------- explorer ---------- */
+      .explorer{display:grid;grid-template-columns:340px 1fr;gap:0;border:2px solid var(--black);border-radius:22px;overflow:hidden;background:#fff}
+      .exp-tabs{display:flex;flex-direction:column;background:var(--paper)}
+      .exp-tab{background:none;border:0;border-bottom:1px solid var(--line);text-align:left;padding:20px 22px;min-height:64px;display:flex;gap:14px;align-items:baseline;width:100%}
+      .exp-tab:last-child{border-bottom:0}
+      .exp-tab .tn{font-family:var(--head);font-weight:700;color:var(--muted);font-size:15px}
+      .exp-tab .tt{font-family:var(--head);font-size:19px;font-weight:600;text-transform:uppercase;letter-spacing:.02em;color:var(--ink2)}
+      .exp-tab.on{background:#fff}
+      .exp-tab.on .tn{color:var(--green-deep)}
+      .exp-tab.on .tt{color:var(--ink)}
+      .exp-tab.on{box-shadow:inset 5px 0 0 var(--green)}
+      .exp-panel{padding:34px 36px}
+      .exp-panel .big{font-family:var(--head);font-size:clamp(26px,3.4vw,38px);font-weight:600;text-transform:uppercase;line-height:1.1}
+      .exp-panel p{color:var(--ink2);margin-top:14px;max-width:560px;font-size:17.5px}
+      .exp-panel blockquote{margin-top:20px;border-left:4px solid var(--green);padding:4px 0 4px 16px;font-size:17px;color:var(--ink)}
+      .exp-panel blockquote footer{margin-top:6px;font-size:14px;color:var(--muted);font-weight:600}
+
+      /* ---------- record / timeline ---------- */
+      .record{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+      .rec-card{border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;background:#fff}
+      .rec-card .yr{font-family:var(--head);font-weight:700;font-size:15px;letter-spacing:.12em;color:var(--green-deep)}
+      .rec-card .big{font-family:var(--head);font-size:30px;font-weight:600;text-transform:uppercase;line-height:1.08;margin:8px 0 10px}
+      .rec-card p{color:var(--ink2);font-size:15.5px}
+      .timeline{display:flex;flex-direction:column}
+      .tl-row{display:grid;grid-template-columns:120px 1fr;gap:22px;padding:28px 0;border-bottom:1px solid var(--line)}
+      .tl-row:last-child{border-bottom:0}
+      .tl-row .yr{font-family:var(--head);font-weight:700;font-size:30px}
+      .tl-row .yr small{display:block;font-size:13px;letter-spacing:.12em;color:var(--green-deep);margin-top:4px}
+      .tl-row h3{font-size:24px;margin-bottom:8px}
+      .tl-row p{color:var(--ink2);max-width:640px}
+      .tl-row p+p{margin-top:8px}
+      .medal-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+      .medal{border:2px solid var(--black);border-radius:99px;padding:6px 14px;font-weight:700;font-size:14.5px;background:#fff}
+      .medal.gold{background:var(--green)}
+      .lessons{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}
+      .lesson{border:1px solid var(--line);border-radius:var(--radius);padding:22px;background:var(--paper)}
+      .lesson .ln{font-family:var(--head);font-weight:700;color:var(--green-deep);font-size:14px;letter-spacing:.1em}
+      .lesson p{margin-top:8px;color:var(--ink);font-size:16.5px;font-weight:500}
+
+      /* ---------- quiz ---------- */
+      .quiz-box{border:2px solid var(--black);border-radius:22px;background:#fff;padding:30px;max-width:760px;margin:0 auto}
+      .quiz-progress{height:10px;background:var(--paper2);border-radius:99px;overflow:hidden;margin-bottom:8px}
+      .quiz-progress i{display:block;height:100%;background:var(--green);border-radius:99px;transition:width .3s ease}
+      .quiz-step{font-size:13.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+      .quiz-q{font-family:var(--head);font-size:clamp(24px,3.4vw,32px);font-weight:600;text-transform:uppercase;line-height:1.15;margin:12px 0 6px}
+      .quiz-sub{color:var(--ink2);margin-bottom:20px}
+      .quiz-opts{display:flex;flex-direction:column;gap:10px}
+      .quiz-opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:#fff;border:2px solid var(--line);border-radius:14px;padding:16px 18px;font-size:17px;font-weight:600;min-height:58px;transition:border-color .12s ease,background .12s ease}
+      .quiz-opt:hover{border-color:var(--black)}
+      .quiz-opt.sel{border-color:var(--black);background:var(--green-soft)}
+      .quiz-opt .dot{width:22px;height:22px;border-radius:50%;border:2.5px solid var(--black);flex:none;display:flex;align-items:center;justify-content:center}
+      .quiz-opt.sel .dot::after{content:"";width:11px;height:11px;border-radius:50%;background:var(--green-deep)}
+      .quiz-nav{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+      .score-ring{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+      .score-num{font-family:var(--head);font-weight:700;font-size:76px;line-height:1}
+      .score-num small{font-size:30px;color:var(--muted)}
+
+      /* ---------- forms ---------- */
+      .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+      .field{display:flex;flex-direction:column;gap:6px}
+      .field.full{grid-column:1/-1}
+      .field label{font-weight:700;font-size:15px}
+      .field input,.field select,.field textarea{border:2px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit;font-size:16.5px;background:#fff;color:var(--ink);width:100%;box-sizing:border-box}
+      .field textarea{min-height:110px;resize:vertical}
+      .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--black);outline:none}
+      .form-note{font-size:14.5px;color:var(--muted);margin-top:12px}
+      .success-box{border:2px solid var(--black);background:var(--green-soft);border-radius:var(--radius);padding:26px}
+      .success-box h3{font-size:24px;margin-bottom:8px}
+      .contact-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:36px}
+      .contact-card{border:1px solid var(--line);border-radius:var(--radius);padding:22px;background:#fff;text-decoration:none;display:block}
+      .contact-card:hover{border-color:var(--black)}
+      .contact-card .cl{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--green-deep)}
+      .contact-card .cv{font-family:var(--head);font-size:19px;font-weight:600;margin-top:6px;word-break:break-word}
+      .contact-card p{color:var(--muted);font-size:14.5px;margin-top:4px}
+
+      /* ---------- faq ---------- */
+      .faq{max-width:820px}
+      .faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:10px;overflow:hidden}
+      .faq-q{width:100%;background:none;border:0;display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:left;padding:18px 20px;font-size:17.5px;font-weight:700;min-height:56px}
+      .faq-q .pm{font-family:var(--head);font-size:22px;color:var(--green-deep);flex:none}
+      .faq-a{display:none;padding:0 20px 18px;color:var(--ink2)}
+      .faq-item.open .faq-a{display:block}
+
+      /* ---------- misc ---------- */
+      .cta-band{border:2px solid var(--black);border-radius:22px;background:var(--green);padding:38px 34px;display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+      .cta-band h2{font-size:clamp(28px,4vw,42px);flex:1;min-width:260px}
+      .cta-band p{width:100%;color:#12351c;font-weight:500;font-size:17.5px}
+      .split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+      .about-photo{display:flex;flex-direction:column;align-items:center;gap:16px}
+      .about-photo .medal-disc{width:min(300px,74vw);aspect-ratio:1;position:relative}
+      .about-photo .medal-disc .disc{position:absolute;inset:0;border-radius:50%;background:var(--green)}
+      .about-photo .medal-disc .ringline{position:absolute;inset:9%;border-radius:50%;border:20px solid var(--black)}
+      .about-photo .medal-disc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:50%}
+      .about-photo figcaption{color:var(--muted);font-size:14.5px;text-align:center;max-width:300px}
+      .verse{border:2px solid var(--black);border-radius:var(--radius);background:#fff;padding:26px}
+      .verse blockquote{font-family:var(--head);font-size:24px;font-weight:500;text-transform:none;line-height:1.3}
+      .verse footer{margin-top:10px;color:var(--muted);font-weight:600;font-size:14.5px}
+      .stat-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:22px}
+      .stat{border:1px solid var(--line);border-radius:14px;padding:14px 18px;background:#fff}
+      .stat b{font-family:var(--head);font-size:24px;display:block;line-height:1.1}
+      .stat span{font-size:14px;color:var(--muted);font-weight:600}
+      .timer-box{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+      .timer-display{font-family:var(--head);font-weight:700;font-size:56px;line-height:1;min-width:170px}
+      .round-pills{display:flex;gap:10px;flex-wrap:wrap}
+      .round-pill{width:52px;height:52px;border-radius:50%;border:2px solid var(--black);background:#fff;font-family:var(--head);font-weight:700;font-size:18px}
+      .round-pill.done{background:var(--green)}
+      .ext-links{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+      .ext-card{border:1px solid var(--line);border-radius:var(--radius);padding:22px;background:#fff;text-decoration:none;display:block}
+      .ext-card:hover{border-color:var(--black)}
+      .ext-card h3{font-size:21px;margin-bottom:6px}
+      .ext-card p{color:var(--ink2);font-size:15.5px}
+      .ext-card .go{font-weight:700;margin-top:10px;display:inline-block}
+      .ext-card .go::after{content:" →"}
+
+      /* ---------- footer / chat ---------- */
+      footer.site{border-top:2px solid var(--black);background:var(--paper);padding:48px 0 30px;margin-top:0}
+      .foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px}
+      footer.site h4{font-family:var(--head);font-size:15px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+      .foot-links{display:flex;flex-direction:column;gap:4px}
+      .foot-links button,.foot-links a{background:none;border:0;text-align:left;padding:7px 0;font-size:16px;color:var(--ink2);text-decoration:none;min-height:36px;font-weight:500}
+      .foot-links button:hover,.foot-links a:hover{color:var(--ink);text-decoration:underline}
+      .foot-bottom{border-top:1px solid var(--line);margin-top:34px;padding-top:18px;display:flex;flex-wrap:wrap;gap:8px 20px;color:var(--muted);font-size:14px}
+      .chat-fab{position:fixed;right:18px;bottom:18px;z-index:70;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+      .chat-panel{display:none;background:#fff;border:2px solid var(--black);border-radius:18px;box-shadow:6px 6px 0 rgba(11,12,7,.9);padding:20px;width:min(320px,calc(100vw - 36px))}
+      .chat-panel.open{display:block}
+      .chat-panel h3{font-size:20px;margin-bottom:6px}
+      .chat-panel p{color:var(--ink2);font-size:15px;margin-bottom:14px}
+      .chat-panel a{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;font-weight:700;margin-bottom:8px;min-height:48px}
+      .chat-panel a:hover{border-color:var(--black);background:var(--green-soft)}
+      .chat-btn{background:var(--black);color:#fff;border:2px solid var(--black);border-radius:99px;padding:13px 22px;font-weight:700;font-size:16px;min-height:52px;box-shadow:4px 4px 0 rgba(11,12,7,.25)}
+      .chat-btn:hover{background:#23251c}
+
+      @media (max-width:960px){
+        .hero-grid{grid-template-columns:1fr;gap:36px}
+        .medallion{order:-1;width:min(320px,80vw)}
+        .paths{grid-template-columns:1fr 1fr}
+        .record{grid-template-columns:1fr}
+        .workout-grid,.split{grid-template-columns:1fr}
+        .explorer{grid-template-columns:1fr}
+        .exp-tabs{flex-direction:row;flex-wrap:wrap;overflow:visible}
+        .exp-tab{flex:1 1 50%;border-right:1px solid var(--line);border-bottom:1px solid var(--line);white-space:normal;padding:16px 18px}
+        .exp-tab.on{box-shadow:inset 0 -5px 0 var(--green)}
+        .contact-cards{grid-template-columns:1fr}
+        .lessons{grid-template-columns:1fr}
+        .foot-grid{grid-template-columns:1fr 1fr}
+        .ext-links{grid-template-columns:1fr}
+      }
+      @media (max-width:640px){
+        nav.main{display:none}
+        .burger{display:flex}
+        section{padding:46px 0}
+        .paths{grid-template-columns:1fr}
+        .form-grid{grid-template-columns:1fr}
+        .tl-row{grid-template-columns:1fr;gap:8px}
+        .station .mv{font-size:17px}
+        .station .dose{font-size:17px}
+        .quiz-box{padding:22px 18px}
+        .cta-band{padding:28px 22px}
+        .exp-panel{padding:26px 22px}
+        .foot-grid{grid-template-columns:1fr}
+        .brand .bt b{font-size:16.5px}
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site">
+      <div class="header-in">
+        <a class="brand" href="#" data-nav="home" aria-label="Coach Leo Arabelo — home">
+          <span class="ring"><img src="data:image/jpeg;base64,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" alt="Leo Arabelo" width="44" height="44" /></span>
+          <span class="bt"><b>Coach Leo Arabelo</b><span>Team LAS · Perth</span></span>
+        </a>
+        <nav class="main" aria-label="Main">
+          <button type="button" class="navlink" data-nav="workout">The Workout</button>
+          <button type="button" class="navlink" data-nav="readiness">Readiness Check</button>
+          <button type="button" class="navlink" data-nav="coaching">Coaching</button>
+          <button type="button" class="navlink" data-nav="results">Results</button>
+          <button type="button" class="navlink" data-nav="about">About</button>
+          <button type="button" class="btn green small apply-btn" data-nav="apply">Apply</button>
+        </nav>
+        <button type="button" class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+      </div>
+      <div class="mobile-menu" id="mobileMenu">
+        <button type="button" data-nav="home">Home <span>→</span></button>
+        <button type="button" data-nav="workout">The Workout <span>→</span></button>
+        <button type="button" data-nav="readiness">Readiness Check <span>→</span></button>
+        <button type="button" data-nav="coaching">1:1 Coaching <span>→</span></button>
+        <button type="button" data-nav="results">Results <span>→</span></button>
+        <button type="button" data-nav="about">About Leo <span>→</span></button>
+        <button type="button" class="btn green" data-nav="apply">Apply for coaching</button>
+      </div>
+    </header>
+
+    <main id="app" tabindex="-1"></main>
+
+    <footer class="site">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <a class="brand" href="#" data-nav="home" style="margin-bottom:14px">
+              <span class="ring"><img src="data:image/jpeg;base64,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" alt="" width="44" height="44" /></span>
+              <span class="bt"><b>Coach Leo Arabelo</b><span>Team LAS · Perth</span></span>
+            </a>
+            <p style="color:var(--ink2);max-width:340px">Helping career-driven 25–35 year olds improve their energy levels, burn fat &amp; create their dream physique.</p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <div class="foot-links">
+              <button type="button" data-nav="workout">The Workout</button>
+              <button type="button" data-nav="readiness">HYROX Readiness Check</button>
+              <button type="button" data-nav="coaching">1:1 Coaching</button>
+              <button type="button" data-nav="results">Leo's Record</button>
+              <button type="button" data-nav="about">About Leo</button>
+              <button type="button" data-nav="apply">Apply / Contact</button>
+            </div>
+          </div>
+          <div>
+            <h4>Talk to Leo</h4>
+            <div class="foot-links">
+              <a href="mailto:coach.leoarabelo@gmail.com">coach.leoarabelo@gmail.com</a>
+              <a href="tel:+61435071838">+61 435 071 838</a>
+              <a href="https://www.instagram.com/coachleoarabelo/" target="_blank" rel="noopener">Instagram — @coachleoarabelo</a>
+              <a href="https://linktr.ee/coachleoarabelo" target="_blank" rel="noopener">Linktree — Work with Me</a>
+            </div>
+          </div>
+        </div>
+        <div class="foot-bottom">
+          <span>© 2026 Coach Leo Arabelo · TEAM LAS · Perth, Western Australia</span>
+          <span>Website concept by ZAUQIN</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="chat-fab">
+      <div class="chat-panel" id="chatPanel" role="dialog" aria-label="Chat options">
+        <h3>Let's talk goals</h3>
+        <p>No cold DMs needed — pick whichever way suits you.</p>
+        <a href="mailto:coach.leoarabelo@gmail.com">✉&nbsp; Email Leo</a>
+        <a href="https://www.instagram.com/coachleoarabelo/" target="_blank" rel="noopener">◎&nbsp; Instagram — @coachleoarabelo</a>
+        <a href="tel:+61435071838">☎&nbsp; Call +61 435 071 838</a>
+        <a href="#" data-nav="apply">→&nbsp; Apply for 1:1 coaching</a>
+      </div>
+      <button type="button" class="chat-btn" id="chatBtn" aria-expanded="false">Let's chat</button>
+    </div>
+    <script>
+      "use strict";
+      var IG = "https://www.instagram.com/coachleoarabelo/";
+      var EMAIL = "coach.leoarabelo@gmail.com";
+
+      var STATIONS = [
+        { mv: "Run", dose: "1000m", note: "Steady pace — this is your engine round after round." },
+        { mv: "DB Goblet Squats", dose: "20 reps", note: "One dumbbell at the chest, full depth." },
+        { mv: "KB Farmer's Carry", dose: "20m", note: "Heavy in both hands. Grip and posture." },
+        { mv: "DB Push Press", dose: "15 reps", note: "Legs drive, arms finish overhead." },
+        { mv: "Sandbag Step-Ups", dose: "20 reps", note: "Sandbag on, step up, alternate legs." },
+        { mv: "Renegade Rows", dose: "12 reps", note: "Plank strong, row each side without rocking." },
+        { mv: "Burpee Broad Jumps", dose: "10m", note: "Burpee, then jump forward. Land soft, go again." }
+      ];
+
+      function stationRows() {
+        return STATIONS.map(function (s, i) {
+          return '<li class="station"><span class="no">' + String(i + 1).padStart(2, "0") + '</span>' +
+            '<span><span class="mv">' + s.mv + '</span><br><span class="note">' + s.note + '</span></span>' +
+            '<span class="dose">' + s.dose + '</span></li>';
+        }).join("");
+      }
+
+      function marquee() {
+        var items = ["HYROX Perth", "Team LAS", "Prove it on race day", "1:1 Online Coaching", "Perth, WA", "Let's talk goals"];
+        var seq = items.map(function (t) { return "<span>" + t + " <i>◆</i></span>"; }).join("");
+        return '<div class="marquee" aria-hidden="true"><div class="marquee-track">' + seq + seq + "</div></div>";
+      }
+
+      function ctaBand(title, text, btnLabel, target) {
+        return '<section style="padding-top:0"><div class="wrap"><div class="cta-band"><h2>' + title + '</h2>' +
+          (text ? "<p>" + text + "</p>" : "") +
+          '<button type="button" class="btn black" data-nav="' + target + '">' + btnLabel + "</button></div></div></section>";
+      }
+
+      /* ================= HOME ================= */
+      function pageHome() {
+        return '' +
+        '<section class="hero"><div class="wrap"><div class="hero-grid">' +
+          '<div>' +
+            '<span class="tag">Perth · Online fitness coach · Team LAS</span>' +
+            '<h1>Prove it on <span class="hl">race day.</span></h1>' +
+            '<p class="lede">Leo Arabelo coaches career-driven 25–35 year olds to improve their energy, burn fat and build their dream physique — with the same training he races himself at HYROX Perth.</p>' +
+            '<div class="hero-ctas">' +
+              '<button type="button" class="btn green" data-nav="readiness">Take the 2-min Readiness Check</button>' +
+              '<button type="button" class="btn" data-nav="workout">Try the free workout</button>' +
+            '</div>' +
+            '<div class="hero-meta"><span><b>2024</b> Nationals Gold</span><span><b>−12 min</b> HYROX Perth 2026</span><span><b>19.3K</b> likes on one workout reel</span></div>' +
+          '</div>' +
+          '<div class="medallion" role="img" aria-label="Leo Arabelo holding a medal, inside his green and black ring">' +
+            '<span class="disc"></span><span class="ringline"></span>' +
+            '<img src="data:image/jpeg;base64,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" alt="" width="400" height="400" />' +
+            '<span class="orbit o1">Team <em>LAS</em></span>' +
+            '<span class="orbit o2">HYROX <em>Perth</em></span>' +
+            '<span class="orbit o3">Est. on <em>the start line</em></span>' +
+          '</div>' +
+        '</div></div></section>' +
+        marquee() +
+
+        /* free workout */
+        '<section><div class="wrap">' +
+          '<div class="sec-head"><span class="tag">Free · From Leo\u2019s feed</span>' +
+          '<h2>The workout <span class="hl">19,308 people</span> stopped for</h2>' +
+          '<p class="lede">Leo\u2019s Beginner HYROX Foundation Workout — posted 14 June 2026 — is the session TEAM LAS starts from. Four rounds, seven stations, nothing fancy. Steady pacing, quality movement.</p></div>' +
+          '<div class="workout-grid">' +
+            '<ul class="station-list">' + stationRows() + '</ul>' +
+            '<div>' +
+              '<div class="note-card"><h3>How Leo runs it</h3>' +
+              '<p>\u201CFocus on steady pacing and quality movement throughout each round.\u201D</p>' +
+              '<p>\u201CThe goal is to build the strength, endurance, and movement patterns needed for HYROX without overcomplicating things.\u201D</p>' +
+              '<p>Rest 2 minutes between rounds. Scale the weights so round four looks like round one.</p>' +
+              '<div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap">' +
+                '<button type="button" class="btn black" data-nav="workout">Open the full workout</button>' +
+                '<a class="btn" href="https://www.instagram.com/reel/DZlg6Rezta5/" target="_blank" rel="noopener">Watch Leo\u2019s reel</a>' +
+              '</div>' +
+              '<p class="src-line">From Leo\u2019s <a href="https://www.instagram.com/reel/DZlg6Rezta5/" target="_blank" rel="noopener">Beginner HYROX Foundation Workout reel</a> — 19,308 likes, 70 comments.</p>' +
+              '</div>' +
+            '</div>' +
+          '</div>' +
+        '</div></section>' +
+
+        /* paths */
+        '<section class="paper"><div class="wrap">' +
+          '<div class="sec-head"><span class="tag">Start here</span><h2>What brings <span class="hl">you</span> here?</h2>' +
+          '<p class="lede">Leo\u2019s coaching is built for busy people with a job, a life, and a goal. Pick yours — every path leads to the same place: a plan built around you.</p></div>' +
+          '<div class="paths">' +
+            '<button type="button" class="path-card" data-nav="coaching"><span class="pn">Path 01</span><h3>Energy &amp; fat loss</h3><p>Feel sharper at work, leaner in the mirror. Leo\u2019s core promise to career-driven 25–35 year olds.</p><span class="go">See how coaching works</span></button>' +
+            '<button type="button" class="path-card" data-nav="coaching"><span class="pn">Path 02</span><h3>Your dream physique</h3><p>Build the shape you\u2019ve pictured — programmed by a Men\u2019s Physique national gold medallist.</p><span class="go">See how coaching works</span></button>' +
+            '<button type="button" class="path-card" data-nav="workout"><span class="pn">Path 03</span><h3>HYROX prep</h3><p>Running plus strength, the TEAM LAS way. Start with the free foundation workout today.</p><span class="go">Try the workout</span></button>' +
+            '<button type="button" class="path-card" data-nav="readiness"><span class="pn">Path 04</span><h3>Not sure yet?</h3><p>Two minutes, six honest questions, one clear answer about where your fitness stands right now.</p><span class="go">Take the Readiness Check</span></button>' +
+          '</div>' +
+        '</div></section>' +
+
+        /* explorer */
+        '<section><div class="wrap">' +
+          '<div class="sec-head"><span class="tag">1:1 online coaching</span><h2>How Leo <span class="hl">coaches</span></h2>' +
+          '<p class="lede">No rigid templates and no hype. These are the themes that run through everything Leo posts, programs and preaches — tap through them.</p></div>' +
+          '<div class="explorer">' +
+            '<div class="exp-tabs" role="tablist" aria-label="How Leo coaches">' +
+              '<button type="button" class="exp-tab on" data-exp="0" role="tab"><span class="tn">01</span><span class="tt">Training programming</span></button>' +
+              '<button type="button" class="exp-tab" data-exp="1" role="tab"><span class="tn">02</span><span class="tt">Nutrition guidance</span></button>' +
+              '<button type="button" class="exp-tab" data-exp="2" role="tab"><span class="tn">03</span><span class="tt">Hybrid &amp; HYROX</span></button>' +
+              '<button type="button" class="exp-tab" data-exp="3" role="tab"><span class="tn">04</span><span class="tt">Honest accountability</span></button>' +
+            '</div>' +
+            '<div class="exp-panel" id="expPanel"></div>' +
+          '</div>' +
+        '</div></section>' +
+
+        /* record teaser */
+        '<section class="paper"><div class="wrap">' +
+          '<div class="sec-head"><span class="tag">The proof</span><h2>A coach who <span class="hl">races</span> what he programs</h2></div>' +
+          '<div class="record">' +
+            '<div class="rec-card"><span class="yr">2021 · First prep season</span><div class="big">Gold, silvers &amp; bronze</div><p>Three shows in his first season: 1× Gold, 2× Silver and 3× Bronze division medals, plus a 4th Overall.</p></div>' +
+            '<div class="rec-card"><span class="yr">2024 · Season A</span><div class="big">Nationals gold</div><p>A 20-week prep, disappointment at the WA state titles — then a comeback to win Gold in Men\u2019s Physique Novice at nationals.</p></div>' +
+            '<div class="rec-card"><span class="yr">2026 · HYROX Perth</span><div class="big">12 minutes faster</div><p>Raced HYROX Perth 12 minutes faster than the year before — while spending race day cheering TEAM LAS members through their own races.</p></div>' +
+          '</div>' +
+          '<div style="margin-top:26px"><button type="button" class="btn black" data-nav="results">See Leo\u2019s full record</button></div>' +
+        '</div></section>' +
+
+        /* readiness band */
+        '<section style="padding-top:0"><div class="wrap"><div class="cta-band"><h2>Ready for race day — or building to it?</h2>' +
+        '<p>The Readiness Check scores you against the exact movements in Leo\u2019s foundation workout, then points you at the right next step. Two minutes, no email needed.</p>' +
+        '<button type="button" class="btn black" data-nav="readiness">Start the check</button></div></div></section>' +
+
+        /* faq preview */
+        '<section style="padding-top:8px"><div class="wrap">' +
+          '<div class="sec-head"><span class="tag">Good questions</span><h2>Before you <span class="hl">apply</span></h2></div>' +
+          '<div class="faq" id="homeFaq">' + faqItems([0, 1, 2]) + '</div>' +
+          '<div style="margin-top:18px"><button type="button" class="btn" data-nav="coaching">All questions, answered on the coaching page</button></div>' +
+        '</div></section>';
+      }
+
+      var EXP = [
+        { big: "Programming with a purpose", body: "Leo publishes his own training blocks down to the set and rep — like his shoulders &amp; arms finisher — because a program you can see is a program you can trust. Your training is built in blocks, with a clear focus for each one.", quote: "\u201CNew block. New focus.\u201D", by: "Leo, on starting a new training block" },
+        { big: "Fuel, not food fear", body: "Nutrition in Leo\u2019s world is guidance, not a rigid meal plan you\u2019ll quit by Friday. Think fuelling training properly — simple, repeatable choices that fit a working life.", quote: "\u201CMost people don\u2019t need a stronger pre-workout. They need a better pre-workout meal. Simple carbs + protein. That\u2019s it.\u201D", by: "Leo, 16 June 2026" },
+        { big: "Strength that can run", body: "Leo layers HYROX and running work on top of bodybuilding — sled strength builders, wall ball sessions, race-pace conditioning — so the physique you build can actually perform on race day.", quote: "\u201CSteady pacing and quality movement.\u201D", by: "Leo\u2019s rule for every HYROX session" },
+        { big: "Honest, even when it\u2019s slower", body: "When a chest, shoulder and bicep injury paused his heavy pressing in 2025, Leo said so publicly and adjusted. That\u2019s the coaching standard: the plan bends around real life instead of breaking.", quote: "\u201CReal growth isn\u2019t always about lifting more. Sometimes it\u2019s about knowing when to hold back.\u201D", by: "Leo, June 2025" }
+      ];
+
+      function renderExp(i) {
+        var panel = document.getElementById("expPanel");
+        if (!panel) return;
+        var e = EXP[i];
+        panel.innerHTML = '<div class="big">' + e.big + '</div><p>' + e.body + '</p>' +
+          '<blockquote>' + e.quote + '<footer>' + e.by + '</footer></blockquote>' +
+          '<div style="margin-top:24px"><button type="button" class="btn black small" data-nav="apply">Apply for 1:1 coaching</button></div>';
+        var tabs = document.querySelectorAll(".exp-tab");
+        tabs.forEach(function (t, j) { t.classList.toggle("on", j === i); });
+      }
+
+      /* ================= FAQ data ================= */
+      var FAQS = [
+        { q: "I\u2019ve never done HYROX. Can I still coach with Leo?", a: "Yes — that\u2019s exactly who the Beginner HYROX Foundation Workout was made for. Leo\u2019s most-loved post is a beginner session built on \u201Csteady pacing and quality movement\u2026 without overcomplicating things.\u201D Coaching meets you at your current level, whether that\u2019s your first race or your fifth." },
+        { q: "What equipment do I need?", a: "For the foundation workout: a pair of dumbbells, kettlebells, a sandbag and somewhere to run 1 km. Leo\u2019s coaching is online, so your program is built around the gym or setup you actually have access to — tell him in your application." },
+        { q: "Is the nutrition a strict meal plan?", a: "No. Leo\u2019s approach is guidance — fuelling training with simple, repeatable choices. In his words: \u201CMost people don\u2019t need a stronger pre-workout. They need a better pre-workout meal. Simple carbs + protein. That\u2019s it.\u201D" },
+        { q: "I\u2019m carrying an injury. Should I wait?", a: "Tell Leo about it in your application. He\u2019s coached through his own — in 2025 a chest, shoulder and bicep injury paused his heavy pressing, and his take was public and honest: \u201CProgress might slow, but we\u2019ve been here before\u2026 Real growth isn\u2019t always about lifting more. Sometimes it\u2019s about knowing when to hold back.\u201D" },
+        { q: "How much does 1:1 coaching cost?", a: "Leo doesn\u2019t publish prices — coaching is discussed on your goals call, once he knows what you need. Apply, talk goals with Leo, and decide with the full picture in front of you. No package is sold off a web page." },
+        { q: "I\u2019m not in Perth. Does that matter?", a: "No. Leo is based in Perth, WA, and his coaching is online — built for career-driven 25–35 year olds wherever they train. Perth locals get the bonus of racing HYROX Perth alongside TEAM LAS." },
+        { q: "How do I actually start?", a: "Fill in the short application on this site. It lands straight in Leo\u2019s inbox at " + EMAIL + " — no cold DM required. Leo replies, you talk goals, and if it\u2019s a fit, your first block gets built." }
+      ];
+
+      function faqItems(idxs) {
+        return idxs.map(function (i) {
+          var f = FAQS[i];
+          return '<div class="faq-item"><button type="button" class="faq-q" data-faq="' + i + '">' + f.q + '<span class="pm">+</span></button>' +
+            '<div class="faq-a">' + f.a + '</div></div>';
+        }).join("");
+      }
+      function faqAll() { return FAQS.map(function (_, i) { return i; }); }
+
+      /* ================= WORKOUT PAGE ================= */
+      var roundsDone = [false, false, false, false];
+      var timer = { left: 120, running: false, int: null };
+
+      function pageWorkout() {
+        return '' +
+        '<section><div class="wrap">' +
+          '<div class="sec-head"><span class="tag">The Workout · Free session</span>' +
+          '<h1 style="font-size:clamp(38px,6vw,64px)">Beginner HYROX <span class="hl">Foundation</span> Workout</h1>' +
+          '<p class="lede">Leo\u2019s most-saved session, exactly as he published it on 14 June 2026. Four rounds of seven stations, two minutes\u2019 rest between rounds. Build the strength, endurance and movement patterns HYROX demands — without overcomplicating things.</p></div>' +
+          '<div class="workout-grid">' +
+            '<div><ul class="station-list">' + stationRows() + '</ul>' +
+            '<p class="src-line">Workout as published in Leo\u2019s <a href="https://www.instagram.com/reel/DZlg6Rezta5/" target="_blank" rel="noopener">Instagram reel</a> (19,308 likes · 70 comments). Weights are yours to scale — quality movement first.</p></div>' +
+            '<div>' +
+              '<div class="note-card"><h3>Track your rounds</h3>' +
+              '<p>Tap each round off as you finish it. Four clean rounds beats four messy ones.</p>' +
+              '<div class="round-pills" style="margin-top:16px" id="roundPills">' +
+                roundsDone.map(function (d, i) { return '<button type="button" class="round-pill' + (d ? " done" : "") + '" data-round="' + i + '" aria-label="Mark round ' + (i + 1) + ' done">' + (i + 1) + '</button>'; }).join("") +
+              '</div>' +
+              '<p id="roundMsg" style="margin-top:14px;font-weight:600;color:var(--green-deep)">' + roundMsg() + '</p></div>' +
+              '<div class="note-card" style="margin-top:16px"><h3>Rest timer — 2:00</h3>' +
+              '<p>Leo\u2019s prescription between rounds. Start it, breathe, go again.</p>' +
+              '<div class="timer-box" style="margin-top:14px"><span class="timer-display" id="timerDisplay">2:00</span>' +
+              '<button type="button" class="btn black small" id="timerBtn">Start rest</button>' +
+              '<button type="button" class="btn small" id="timerReset">Reset</button></div></div>' +
+              '<div class="note-card" style="margin-top:16px"><h3>Leo\u2019s coaching notes</h3>' +
+              '<p>\u201CFocus on steady pacing and quality movement throughout each round.\u201D</p>' +
+              '<p>\u201CThe goal is to build the strength, endurance, and movement patterns needed for HYROX without overcomplicating things.\u201D</p></div>' +
+            '</div>' +
+          '</div>' +
+        '</div></section>' +
+        '<section class="paper"><div class="wrap">' +
+          '<div class="sec-head"><span class="tag">Keep going</span><h2>More sessions from <span class="hl">Leo\u2019s feed</span></h2></div>' +
+          '<div class="ext-links">' +
+            '<a class="ext-card" href="https://www.instagram.com/reel/DaFsVGOOnc0/" target="_blank" rel="noopener"><h3>HYROX Sled Strength Builder</h3><p>2 rounds — 600m run, 750m RowErg, 50m sled push and more. Leo\u2019s strength session for the sled stations.</p><span class="go">Watch on Instagram</span></a>' +
+            '<a class="ext-card" href="https://www.instagram.com/reel/DZ7TK_rhHra/" target="_blank" rel="noopener"><h3>Wall Ball Strength Workout</h3><p>Wall balls are consistently rated the hardest station in HYROX. Leo\u2019s session for getting stronger at them.</p><span class="go">Watch on Instagram</span></a>' +
+          '</div>' +
+        '</div></section>' +
+        ctaBand("Finished all four rounds?", "That\u2019s the base. The Readiness Check shows how race-ready it is — and coaching is how you build on it.", "Take the Readiness Check", "readiness");
+      }
+
+      function roundMsg() {
+        var n = roundsDone.filter(Boolean).length;
+        if (n === 0) return "Round 1 — steady pacing, quality movement.";
+        if (n === 4) return "All four rounds done. That\u2019s a foundation session in the bank.";
+        return n + " of 4 rounds done. Keep the movement clean.";
+      }
+      function refreshRounds() {
+        var pills = document.querySelectorAll(".round-pill");
+        pills.forEach(function (p, i) { p.classList.toggle("done", roundsDone[i]); });
+        var m = document.getElementById("roundMsg");
+        if (m) m.textContent = roundMsg();
+      }
+      function fmtTime(s) { return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); }
+      function stopTimer() {
+        if (timer.int) { clearInterval(timer.int); timer.int = null; }
+        timer.running = false;
+        var b = document.getElementById("timerBtn");
+        if (b) b.textContent = timer.left === 0 ? "Start rest" : "Resume rest";
+      }
+      function tickTimer() {
+        var d = document.getElementById("timerDisplay");
+        if (d) d.textContent = fmtTime(timer.left);
+      }
+
+      /* ================= READINESS CHECK ================= */
+      var QUIZ = [
+        { q: "The workout opens with a 1 km run", sub: "Every round starts on the run. How does 1,000 metres sound right now?", opts: [
+          { t: "Easy — I run regularly", s: 2 }, { t: "Doable, with walk breaks", s: 1 }, { t: "That\u2019s the hard part", s: 0 } ] },
+        { q: "20 goblet squats, dumbbell at your chest", sub: "Four rounds in, legs already warm. Where are you?", opts: [
+          { t: "No problem, full depth", s: 2 }, { t: "Tough, but I\u2019d get them done", s: 1 }, { t: "Not yet", s: 0 } ] },
+        { q: "Farmer\u2019s carry, 20 metres, heavy both hands", sub: "Grip, posture, composure. Honest answer.", opts: [
+          { t: "Grip is a strength of mine", s: 2 }, { t: "Getting there", s: 1 }, { t: "Grip gives out first", s: 0 } ] },
+        { q: "15 push presses, overhead under fatigue", sub: "Legs drive, arms finish. How\u2019s your pressing?", opts: [
+          { t: "Confident overhead", s: 2 }, { t: "Some experience", s: 1 }, { t: "New to me", s: 0 } ] },
+        { q: "Burpee broad jumps to finish the round", sub: "The last station of every round. And one lifestyle question after this.", opts: [
+          { t: "Bring them on", s: 2 }, { t: "Slow, but I\u2019d finish", s: 1 }, { t: "That\u2019s a wall right now", s: 0 } ] },
+        { q: "How many days a week can you honestly train?", sub: "Career, family, life included. Honest beats ambitious.", opts: [
+          { t: "4 or more days", s: 2 }, { t: "3 days, consistently", s: 1 }, { t: "1–2 days at the moment", s: 0 } ] }
+      ];
+      var quiz = { step: 0, answers: [], done: false };
+
+      function quizScore() { return quiz.answers.reduce(function (a, b) { return a + b; }, 0); }
+
+      function pageReadiness() {
+        var inner;
+        if (quiz.done) {
+          var s = quizScore(), max = QUIZ.length * 2;
+          var band, advice;
+          if (s >= 10) { band = "Race-day base: built"; advice = "You\u2019re moving like someone ready to train the TEAM LAS way. The next step isn\u2019t another free workout — it\u2019s a program built around your race. Apply for 1:1 coaching and talk goals with Leo."; }
+          else if (s >= 6) { band = "The base is building"; advice = "You\u2019ve got pieces of the engine — now they need structure. Start the free foundation workout this week, and apply for coaching so Leo can build the base with you instead of you guessing alone."; }
+          else { band = "Everyone starts somewhere"; advice = "This is exactly the starting line Leo built the foundation workout for — it scales down, and steady pacing beats ego. Try it this week, then apply: coaching exists for this stage, not just the finish line."; }
+          inner = '<div class="quiz-box"><span class="quiz-step">Your result</span>' +
+            '<div class="score-ring" style="margin-top:16px"><span class="score-num">' + s + '<small>/' + max + '</small></span>' +
+            '<div><h2 style="font-size:30px">' + band + '</h2><p style="color:var(--ink2);margin-top:6px;max-width:420px">' + advice + '</p></div></div>' +
+            '<div class="quiz-nav"><button type="button" class="btn green" data-nav="apply">Apply for 1:1 coaching</button>' +
+            '<button type="button" class="btn" data-nav="workout">Try the free workout</button>' +
+            '<button type="button" class="btn" id="quizRetake">Retake the check</button></div></div>';
+        } else {
+          var q = QUIZ[quiz.step];
+          var pct = Math.round((quiz.step / QUIZ.length) * 100);
+          inner = '<div class="quiz-box"><div class="quiz-progress"><i style="width:' + pct + '%"></i></div>' +
+            '<span class="quiz-step">Question ' + (quiz.step + 1) + ' of ' + QUIZ.length + '</span>' +
+            '<div class="quiz-q">' + q.q + '</div><p class="quiz-sub">' + q.sub + '</p>' +
+            '<div class="quiz-opts">' + q.opts.map(function (o, i) {
+              var sel = quiz.answers[quiz.step] === o.s ? " sel" : "";
+              return '<button type="button" class="quiz-opt' + sel + '" data-quiz-opt="' + i + '"><span class="dot"></span>' + o.t + '</button>';
+            }).join("") + '</div>' +
+            '<div class="quiz-nav">' +
+              (quiz.step > 0 ? '<button type="button" class="btn" id="quizBack">Back</button>' : '') +
+              '<button type="button" class="btn black" id="quizNext"' + (quiz.answers[quiz.step] === undefined ? ' disabled style="opacity:.45"' : '') + '>' +
+              (quiz.step === QUIZ.length - 1 ? "See my result" : "Next question") + '</button>' +
+            '</div></div>';
+        }
+        return '<section><div class="wrap">' +
+          '<div class="sec-head center"><span class="tag">HYROX Readiness Check</span>' +
+          '<h2>Two minutes. <span class="hl">One honest answer.</span></h2>' +
+          '<p class="lede">Built from the exact movements in Leo\u2019s Beginner HYROX Foundation Workout. Answer honestly — the score routes you to the right next step, not a sales pitch.</p></div>' +
+          inner + '</div></section>';
+      }
+
+      /* ================= COACHING PAGE ================= */
+      function pageCoaching() {
+        return '' +
+        '<section><div class="wrap">' +
+          '<div class="sec-head"><span class="tag">1:1 Online Coaching</span>' +
+          '<h1 style="font-size:clamp(38px,6vw,64px)">Coaching, built <span class="hl">around you</span></h1>' +
+          '<p class="lede">Leo\u2019s one offer is 1:1 online coaching for career-driven 25–35 year olds: more energy, less fat, a physique you\u2019re proud of — and, if you want it, a start line at HYROX. It starts with a conversation, not a checkout button.</p></div>' +
+          '<div class="explorer">' +
+            '<div class="exp-tabs" role="tablist" aria-label="How Leo coaches">' +
+              '<button type="button" class="exp-tab on" data-exp="0" role="tab"><span class="tn">01</span><span class="tt">Training programming</span></button>' +
+              '<button type="button" class="exp-tab" data-exp="1" role="tab"><span class="tn">02</span><span class="tt">Nutrition guidance</span></button>' +
+              '<button type="button" class="exp-tab" data-exp="2" role="tab"><span class="tn">03</span><span class="tt">Hybrid &amp; HYROX</span></button>' +
+              '<button type="button" class="exp-tab" data-exp="3" role="tab"><span class="tn">04</span><span class="tt">Honest accountability</span></button>' +
+            '</div>' +
+            '<div class="exp-panel" id="expPanel"></div>' +
+          '</div>' +
+          '<p class="src-line" style="margin-top:14px">These are the themes that run through Leo\u2019s own published training and coaching content — your exact program is built with Leo after your goals call.</p>' +
+        '</div></section>' +
+        '<section class="paper"><div class="wrap">' +
+          '<div class="sec-head"><span class="tag">How joining works</span><h2>Three steps, <span class="hl">no cold DM</span></h2></div>' +
+          '<div class="record">' +
+            '<div class="rec-card"><span class="yr">Step 01</span><div class="big">Apply</div><p>Two minutes on the application form — your goal, your training now, anything Leo should know. It lands straight in his inbox.</p></div>' +
+            '<div class="rec-card"><span class="yr">Step 02</span><div class="big">Talk goals</div><p>Leo replies and you talk goals — where you are, where you want to be, what your week actually looks like. Coaching and pricing are covered here, openly.</p></div>' +
+            '<div class="rec-card"><span class="yr">Step 03</span><div class="big">First block</div><p>If it\u2019s a fit, your first training block gets built around your life — and the work starts. Bigger picture, always.</p></div>' +
+          '</div>' +
+          '<div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap"><button type="button" class="btn green" data-nav="apply">Start your application</button><button type="button" class="btn" data-nav="readiness">Not sure? Take the Readiness Check</button></div>' +
+        '</div></section>' +
+        '<section><div class="wrap">' +
+          '<div class="sec-head"><span class="tag">Questions</span><h2>Asked, <span class="hl">answered</span></h2></div>' +
+          '<div class="faq">' + faqItems(faqAll()) + '</div>' +
+        '</div></section>';
+      }
+
+      /* ================= RESULTS PAGE ================= */
+      function pageResults() {
+        return '' +
+        '<section><div class="wrap">' +
+          '<div class="sec-head"><span class="tag">Results · Leo\u2019s own record</span>' +
+          '<h1 style="font-size:clamp(38px,6vw,64px)">The standard he <span class="hl">coaches to</span></h1>' +
+          '<p class="lede">This page is Leo\u2019s own record — stage, start line and feed. It\u2019s the proof behind the programming: a coach who has prepped, raced, failed, adjusted and come back.</p></div>' +
+          '<div class="timeline">' +
+            '<div class="tl-row"><div class="yr">2021<small>First prep season</small></div><div>' +
+              '<h3>Three shows. A full medal set.</h3>' +
+              '<p>Leo\u2019s first season of physique prep, in his words: \u201CMy first season of prep in the books! So grateful and happy to be a part of 3 shows.\u201D He walked away with medals in every colour — backed by the FORM Training and BFT Osborne Park family he still trains with today.</p>' +
+              '<div class="medal-row"><span class="medal gold">1× Gold — Division</span><span class="medal">2× Silver — Division</span><span class="medal">3× Bronze — Division</span><span class="medal">1× 4th Overall</span></div>' +
+            '</div></div>' +
+            '<div class="tl-row"><div class="yr">2024<small>Season A</small></div><div>' +
+              '<h3>Disappointment, then nationals gold</h3>' +
+              '<p>A 20-week prep aimed at the WA state titles ended in his own disappointment. Leo\u2019s response was a comeback: Gold for Men\u2019s Physique Novice at nationals. The lessons he published afterwards are the ones he coaches by:</p>' +
+              '<div class="lessons">' +
+                '<div class="lesson"><span class="ln">Lesson 01</span><p>Seize every opportunity, even when underconfident.</p></div>' +
+                '<div class="lesson"><span class="ln">Lesson 02</span><p>The biggest pressure came from internal expectations, not external influences.</p></div>' +
+                '<div class="lesson"><span class="ln">Lesson 03</span><p>Being present is key — dwelling on the future brings anxiety; overthinking the past brings mixed emotions.</p></div>' +
+              '</div>' +
+            '</div></div>' +
+            '<div class="tl-row"><div class="yr">2026<small>HYROX Perth</small></div><div>' +
+              '<h3>12 minutes faster — and coaching all day</h3>' +
+              '<p>\u201CSpent most of race day running all over the place trying to catch as many of our members and clients racing as much as possible. Still managed to fit in my own race — and 12 minutes faster than last year.\u201D That\u2019s TEAM LAS on race day: Leo races, and Leo coaches, on the same day.</p>' +
+              '<div class="medal-row"><span class="medal gold">HYROX Perth — 12 min faster YoY</span><span class="medal">TEAM LAS racing together</span></div>' +
+            '</div></div>' +
+            '<div class="tl-row"><div class="yr">2026<small>The feed</small></div><div>' +
+              '<h3>One workout, 19,308 likes</h3>' +
+              '<p>Leo\u2019s Beginner HYROX Foundation Workout reel (14 June 2026) became his breakout post — 19,308 likes and 70 comments — because it gave beginners a real session, not a teaser. It\u2019s free on this site, exactly as published.</p>' +
+              '<div style="margin-top:14px"><button type="button" class="btn black" data-nav="workout">Train the workout</button></div>' +
+            '</div></div>' +
+          '</div>' +
+        '</div></section>' +
+        ctaBand("Want a record of your own?", "It starts the same way Leo\u2019s did — one honest conversation about goals.", "Apply for coaching", "apply");
+      }
+
+      /* ================= ABOUT PAGE ================= */
+      function pageAbout() {
+        return '' +
+        '<section><div class="wrap">' +
+          '<div class="sec-head"><span class="tag">About Leo</span>' +
+          '<h1 style="font-size:clamp(38px,6vw,64px)">Competitor first. <span class="hl">Coach always.</span></h1></div>' +
+          '<div class="split">' +
+            '<div>' +
+              '<p class="lede" style="margin-top:0">Leo Arabelo is a 32-year-old online fitness coach in Perth, Western Australia. He helps career-driven 25–35 year olds improve their energy levels, burn fat and create their dream physique — and he leads the community that trains and races with him: TEAM LAS.</p>' +
+              '<p style="color:var(--ink2);margin-top:16px">His coaching grew out of competing. A first prep season in 2021 brought a full set of division medals; a harder season in 2024 brought disappointment at state level, then a national gold. These days his arena is HYROX — racing in Perth with his members beside him, and building hybrid athletes who are strong enough to run and fit enough to lift.</p>' +
+              '<p style="color:var(--ink2);margin-top:16px">He\u2019s honest about the unglamorous parts, too. In 2025 a chest, shoulder and bicep injury paused his heavy pressing, and he coached through it publicly: \u201CProgress might slow, but we\u2019ve been here before with injuries. Real growth isn\u2019t always about lifting more. Sometimes it\u2019s about knowing when to hold back.\u201D</p>' +
+              '<p style="color:var(--ink2);margin-top:16px">You\u2019ll find Leo training at FORM Training and with the BFT Osborne Park crew — the same community that backed his first season. Faith sits underneath all of it, quoted on stage in 2021 and still how he marks the big days.</p>' +
+              '<div class="stat-row">' +
+                '<div class="stat"><b>7,455</b><span>Instagram followers</span></div>' +
+                '<div class="stat"><b>144</b><span>Posts of training &amp; racing</span></div>' +
+                '<div class="stat"><b>Perth</b><span>Based in Western Australia</span></div>' +
+                '<div class="stat"><b>TEAM LAS</b><span>His coaching community</span></div>' +
+              '</div>' +
+            '</div>' +
+            '<div>' +
+              '<figure class="about-photo"><div class="medal-disc"><span class="disc"></span><span class="ringline"></span><img src="data:image/jpeg;base64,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" alt="Leo Arabelo holding a competition medal" width="300" height="300" /></div>' +
+              '<figcaption>Leo with a hard-earned medal — the photo his whole community knows him by.</figcaption></figure>' +
+              '<div class="verse" style="margin-top:26px"><blockquote>\u201CI can do all this through him who gives me strength.\u201D</blockquote><footer>Philippians 4:13 — quoted by Leo on stage, 2021</footer></div>' +
+              '<div class="note-card" style="margin-top:16px"><h3>Leo in his own words</h3>' +
+              '<p>\u201CSteady pacing and quality movement.\u201D</p>' +
+              '<p>\u201CBigger picture, always.\u201D</p>' +
+              '<p>\u201CThe work continues, just in a different form.\u201D</p></div>' +
+            '</div>' +
+          '</div>' +
+        '</div></section>' +
+        ctaBand("Train with Leo", "Applications are open. Two minutes now, a goals conversation next.", "Apply for 1:1 coaching", "apply");
+      }
+
+      /* ================= APPLY / CONTACT ================= */
+      var applied = false;
+      function pageApply() {
+        var formHtml;
+        if (applied) {
+          formHtml = '<div class="success-box"><h3>Application ready to send</h3>' +
+            '<p style="color:var(--ink2)">Your email app should have opened with your application addressed to Leo at ' + EMAIL + '. If it didn\u2019t, use the button below — or just email him directly and say you came from the website.</p>' +
+            '<div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn black" id="resendMail" href="#">Open the email again</a>' +
+            '<button type="button" class="btn" id="applyAgain">Start a new application</button></div></div>';
+        } else {
+          formHtml = '<form id="applyForm" novalidate>' +
+            '<div class="form-grid">' +
+              '<div class="field"><label for="fName">Your name</label><input id="fName" name="name" type="text" autocomplete="name" required placeholder="e.g. Jordan Smith" /></div>' +
+              '<div class="field"><label for="fEmail">Your email</label><input id="fEmail" name="email" type="email" autocomplete="email" required placeholder="you@email.com" /></div>' +
+              '<div class="field"><label for="fAge">Age range</label><select id="fAge" name="age"><option>25–30</option><option>31–35</option><option>Under 25</option><option>Over 35</option></select></div>' +
+              '<div class="field"><label for="fGoal">Main goal</label><select id="fGoal" name="goal"><option>Energy &amp; fat loss</option><option>Build my dream physique</option><option>HYROX prep</option><option>All of it</option><option>Not sure yet</option></select></div>' +
+              '<div class="field"><label for="fTrain">Training right now</label><select id="fTrain" name="training"><option>Training 3+ days a week</option><option>Training 1–2 days a week</option><option>Starting from scratch</option><option>Coming back from injury</option></select></div>' +
+              '<div class="field"><label for="fContact">Best way for Leo to reply</label><select id="fContact" name="contact"><option>Email</option><option>Phone call</option><option>Instagram DM</option></select></div>' +
+              '<div class="field full"><label for="fMsg">Anything Leo should know?</label><textarea id="fMsg" name="msg" placeholder="Your schedule, your gym, injuries, your HYROX date — anything that helps."></textarea></div>' +
+            '</div>' +
+            '<p class="form-note" id="formError" style="color:#b3261e;font-weight:600"></p>' +
+            '<div style="margin-top:18px"><button type="submit" class="btn green">Send my application to Leo</button></div>' +
+            '<p class="form-note">This opens your email app with the application pre-filled to ' + EMAIL + ' — nothing is sent until you press send there. Prefer talking first? Email or DM Leo any time.</p>' +
+          '</form>';
+        }
+        return '<section><div class="wrap">' +
+          '<div class="sec-head"><span class="tag">Apply · Contact</span>' +
+          '<h1 style="font-size:clamp(38px,6vw,64px)">Let\u2019s talk <span class="hl">goals</span></h1>' +
+          '<p class="lede">This replaces the cold DM. Two minutes here, and Leo has everything he needs to reply properly.</p></div>' +
+          '<div class="contact-cards">' +
+            '<a class="contact-card" href="mailto:' + EMAIL + '"><span class="cl">Email</span><div class="cv">' + EMAIL + '</div><p>Applications and questions, straight to Leo\u2019s inbox.</p></a>' +
+            '<a class="contact-card" href="tel:+61435071838"><span class="cl">Phone</span><div class="cv">+61 435 071 838</div><p>Perth, Western Australia.</p></a>' +
+            '<a class="contact-card" href="' + IG + '" target="_blank" rel="noopener"><span class="cl">Instagram</span><div class="cv">@coachleoarabelo</div><p>7,455 followers · training, racing and TEAM LAS.</p></a>' +
+          '</div>' +
+          '<div class="split" style="grid-template-columns:1.15fr .85fr">' +
+            '<div>' + formHtml + '</div>' +
+            '<div><div class="note-card"><h3>What happens next</h3>' +
+              '<p><b>1.</b> Your application lands in Leo\u2019s inbox.</p>' +
+              '<p><b>2.</b> Leo replies and you book a time to talk goals.</p>' +
+              '<p><b>3.</b> Coaching, pricing and your first block are covered on that call — openly, with the full picture.</p>' +
+              '<p style="margin-top:12px">No prices live on this page because Leo doesn\u2019t sell packages off a page. You\u2019ll know everything before you decide anything.</p></div>' +
+              '<div class="note-card" style="margin-top:16px"><h3>Not ready to apply?</h3>' +
+              '<p>Take the 2-minute Readiness Check, or train the free foundation workout this week. Both are Leo\u2019s, both are free.</p>' +
+              '<div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button type="button" class="btn black small" data-nav="readiness">Readiness Check</button><button type="button" class="btn small" data-nav="workout">The Workout</button></div></div>' +
+            '</div>' +
+          '</div>' +
+        '</div></section>';
+      }
+
+      /* ================= ROUTER ================= */
+      var PAGES = { home: pageHome, workout: pageWorkout, readiness: pageReadiness, coaching: pageCoaching, results: pageResults, about: pageAbout, apply: pageApply };
+      var TITLES = { home: "Coach Leo Arabelo — Online Fitness Coach, Perth | TEAM LAS", workout: "The Workout — Beginner HYROX Foundation | Coach Leo Arabelo", readiness: "HYROX Readiness Check | Coach Leo Arabelo", coaching: "1:1 Online Coaching | Coach Leo Arabelo", results: "Leo\u2019s Record — Results | Coach Leo Arabelo", about: "About Leo Arabelo | TEAM LAS, Perth", apply: "Apply for Coaching | Coach Leo Arabelo" };
+      var route = { page: "home" };
+      var lastMailto = "";
+
+      function render() {
+        stopTimer();
+        var app = document.getElementById("app");
+        app.innerHTML = PAGES[route.page]();
+        document.title = TITLES[route.page];
+        document.querySelectorAll("nav.main .navlink").forEach(function (b) {
+          b.classList.toggle("on", b.getAttribute("data-nav") === route.page);
+        });
+        if (route.page === "home" || route.page === "coaching") renderExp(0);
+        window.scrollTo({ top: 0, behavior: "auto" });
+      }
+
+      function go(page) {
+        if (!PAGES[page]) page = "home";
+        route.page = page;
+        var mm = document.getElementById("mobileMenu");
+        mm.classList.remove("open");
+        document.getElementById("burger").setAttribute("aria-expanded", "false");
+        document.getElementById("chatPanel").classList.remove("open");
+        document.getElementById("chatBtn").setAttribute("aria-expanded", "false");
+        render();
+      }
+
+      /* ================= DELEGATED EVENTS ================= */
+      document.addEventListener("click", function (ev) {
+        var navEl = ev.target.closest("[data-nav]");
+        if (navEl) { ev.preventDefault(); go(navEl.getAttribute("data-nav")); return; }
+
+        if (ev.target.closest("#burger")) {
+          var mm = document.getElementById("mobileMenu");
+          var open = mm.classList.toggle("open");
+          document.getElementById("burger").setAttribute("aria-expanded", String(open));
+          return;
+        }
+        if (ev.target.closest("#chatBtn")) {
+          var panel = document.getElementById("chatPanel");
+          var o = panel.classList.toggle("open");
+          document.getElementById("chatBtn").setAttribute("aria-expanded", String(o));
+          return;
+        }
+        var expTab = ev.target.closest("[data-exp]");
+        if (expTab) { renderExp(parseInt(expTab.getAttribute("data-exp"), 10)); return; }
+
+        var faqBtn = ev.target.closest("[data-faq]");
+        if (faqBtn) {
+          var item = faqBtn.closest(".faq-item");
+          var nowOpen = item.classList.toggle("open");
+          faqBtn.querySelector(".pm").textContent = nowOpen ? "−" : "+";
+          return;
+        }
+        var roundBtn = ev.target.closest("[data-round]");
+        if (roundBtn) {
+          var i = parseInt(roundBtn.getAttribute("data-round"), 10);
+          roundsDone[i] = !roundsDone[i];
+          refreshRounds();
+          return;
+        }
+        if (ev.target.closest("#timerBtn")) {
+          if (timer.running) { stopTimer(); return; }
+          if (timer.left === 0) timer.left = 120;
+          timer.running = true;
+          document.getElementById("timerBtn").textContent = "Pause";
+          timer.int = setInterval(function () {
+            timer.left -= 1;
+            tickTimer();
+            if (timer.left <= 0) { timer.left = 0; tickTimer(); stopTimer(); document.getElementById("timerBtn").textContent = "Start rest"; }
+          }, 1000);
+          return;
+        }
+        if (ev.target.closest("#timerReset")) {
+          stopTimer(); timer.left = 120; tickTimer();
+          document.getElementById("timerBtn").textContent = "Start rest";
+          return;
+        }
+        var opt = ev.target.closest("[data-quiz-opt]");
+        if (opt) {
+          var oi = parseInt(opt.getAttribute("data-quiz-opt"), 10);
+          quiz.answers[quiz.step] = QUIZ[quiz.step].opts[oi].s;
+          render();
+          return;
+        }
+        if (ev.target.closest("#quizNext")) {
+          if (quiz.answers[quiz.step] === undefined) return;
+          if (quiz.step === QUIZ.length - 1) { quiz.done = true; } else { quiz.step += 1; }
+          render();
+          return;
+        }
+        if (ev.target.closest("#quizBack")) { if (quiz.step > 0) quiz.step -= 1; render(); return; }
+        if (ev.target.closest("#quizRetake")) { quiz = { step: 0, answers: [], done: false }; render(); return; }
+        if (ev.target.closest("#applyAgain")) { applied = false; render(); return; }
+        var rs = ev.target.closest("#resendMail");
+        if (rs) { ev.preventDefault(); if (lastMailto) window.location.href = lastMailto; return; }
+      });
+
+      document.addEventListener("submit", function (ev) {
+        if (ev.target.id !== "applyForm") return;
+        ev.preventDefault();
+        var name = document.getElementById("fName").value.trim();
+        var email = document.getElementById("fEmail").value.trim();
+        var err = document.getElementById("formError");
+        if (!name || !email || email.indexOf("@") < 1) {
+          err.textContent = "Please add your name and a valid email so Leo can reply to you.";
+          return;
+        }
+        var age = document.getElementById("fAge").value;
+        var goal = document.getElementById("fGoal").value;
+        var training = document.getElementById("fTrain").value;
+        var contact = document.getElementById("fContact").value;
+        var msg = document.getElementById("fMsg").value.trim();
+        var subject = "Coaching application — " + name;
+        var body = "Hi Leo,\n\nI\u2019d like to apply for 1:1 online coaching.\n\n" +
+          "Name: " + name + "\nEmail: " + email + "\nAge range: " + age +
+          "\nMain goal: " + goal + "\nTraining right now: " + training +
+          "\nBest way to reply: " + contact +
+          (quiz.done ? "\nMy HYROX Readiness Check score: " + quizScore() + "/" + (QUIZ.length * 2) : "") +
+          (msg ? "\n\nAnything you should know:\n" + msg : "") +
+          "\n\n— Sent from the Coach Leo Arabelo website";
+        lastMailto = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+        applied = true;
+        render();
+        window.location.href = lastMailto;
+      });
+
+      render();
+    </script>
+  </body>
+</html>
