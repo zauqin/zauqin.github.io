@@ -5135,45 +5135,130 @@ body.view-assistant .pagehead p{margin-top:6px;font-size:14px;line-height:1.55}
 .hero-dots button{width:8px;height:8px;border-radius:50%}
 .pacc[open] summary::after,#process .pstep[open] summary::after{content:"+";transform:rotate(45deg)}
 
-/* ===== LOGO, two transparent versions, no plaque, no box =====
-   gramsico-logo-black.png: green Gramsico, black FURNISHING,
-   for the light header bar, inner pages and the cream footer.
-   gramsico-logo-white.png: green Gramsico, white FURNISHING,
-   shown only while the header floats over the dark hero.
-   Both are truly transparent, so the logo sits directly on
-   the photograph or the bar with nothing behind it. Sized
-   large enough that the whole Gramsico FURNISHING reads
-   clearly on desktop and phone alike. */
+/* ===== LOGO, transparent, no background, no box, ever =====
+   gramsico-logo-clear-black.png: green Gramsico, black
+   FURNISHING, for the scrolled header bar, inner pages and
+   the footer. gramsico-logo-clear-white.png: green Gramsico,
+   white FURNISHING, only while the header floats over the
+   hero photograph, before scrolling. Both files are truly
+   transparent (alpha 0 around the letters), and nothing is
+   painted behind them: no plaque, no dark band, no shadow
+   box. The logo sits directly on the photograph or on the
+   cream bar. Before scroll the white FURNISHING reads over
+   the hero's own soft top shading; after scroll the header
+   bar is solid cream, so the black FURNISHING reads clearly.
+   New file names on purpose, so no browser can keep serving
+   an older cached logo image with a background baked in. */
+body.view-home:not(.scrolled) header{
+  background:transparent!important;border-bottom-color:transparent!important;
+  box-shadow:none!important}
+body.view-home.scrolled header{background:#fffefb!important}
 header .logo,body.view-home header .logo,
 body.view-home.scrolled header .logo,
 body.view-home:not(.scrolled) header .logo{
-  background:transparent!important;padding:4px 2px;border-radius:0;
-  box-shadow:none!important;line-height:0;flex:0 0 auto}
+  background:transparent!important;background-image:none!important;
+  border:0!important;padding:4px 2px;border-radius:0;
+  box-shadow:none!important;line-height:0;flex:0 0 auto;
+  -webkit-tap-highlight-color:transparent}
 header .logo img,body.view-home header .logo img,
+body.view-home.scrolled header .logo img,
 body.view-home:not(.scrolled) header .logo img{
-  width:186px;height:auto;max-width:none;
-  object-fit:contain;background:transparent!important}
+  width:186px;height:auto;max-width:none;object-fit:contain;
+  background:transparent!important;background-image:none!important;
+  border:0!important;box-shadow:none!important}
 header .logo .logo-main{display:block!important;filter:none!important}
-header .logo .logo-hero{display:none!important}
+header .logo .logo-hero{display:none!important;filter:none!important}
 body.view-home:not(.scrolled) header .logo .logo-main{display:none!important}
 body.view-home:not(.scrolled) header .logo .logo-hero{display:block!important;
-  filter:drop-shadow(0 1px 3px rgba(0,0,0,.55))
-         drop-shadow(0 2px 14px rgba(0,0,0,.45))!important}
-footer .fbrand img{display:block;width:196px;height:auto;background:transparent;
-  padding:0;box-shadow:none}
+  /* letter-shaped shadow only, so the white FURNISHING stays
+     clear over a light hero slide; it follows the letters,
+     it is not a rectangle or a background behind the logo */
+  filter:drop-shadow(0 1px 3px rgba(0,0,0,.65))
+         drop-shadow(0 2px 10px rgba(0,0,0,.45))!important}
+header .langbtn{white-space:nowrap;flex:0 0 auto}
+body.view-home.scrolled header .logo .logo-main{display:block!important;
+  filter:none!important}
+body.view-home.scrolled header .logo .logo-hero{display:none!important}
+footer .fbrand img{display:block;width:196px;height:auto;
+  background:transparent!important;padding:0;border:0;box-shadow:none}
 @media(max-width:1023px){
-  header .logo img,body.view-home header .logo img{width:168px}
+  header .logo img,body.view-home header .logo img,
+  body.view-home.scrolled header .logo img,
+  body.view-home:not(.scrolled) header .logo img{width:168px}
 }
 @media(max-width:719px){
   header .logo,body.view-home header .logo,
   body.view-home.scrolled header .logo,
   body.view-home:not(.scrolled) header .logo{padding:3px 1px}
   header .logo img,body.view-home header .logo img,
+  body.view-home.scrolled header .logo img,
   body.view-home:not(.scrolled) header .logo img{width:min(152px,37vw)}
   footer .fbrand img{width:168px}
 }
 @media(max-width:360px){
-  header .logo img,body.view-home header .logo img{width:35vw}
+  header .logo img,body.view-home header .logo img,
+  body.view-home.scrolled header .logo img,
+  body.view-home:not(.scrolled) header .logo img{width:35vw}
+}
+
+/* ===== CUSTOM STUDIO TEASER, phone only =====
+   The three steps sit in ONE row: 1 Fabric & colour,
+   2 Measurement and 3 Open, close, order side by side,
+   the third in the empty space beside the first two,
+   never wrapping under them. The Start button is a
+   normal size, not a full-width banner, and carries no
+   green fill: only its border/box and its text (and the
+   arrow box) are Gramsico green. Desktop is untouched. */
+@media(max-width:719px){
+  .teaser-steps{display:grid;grid-template-columns:1.12fr .92fr 1.28fr;
+    gap:6px;margin-top:22px}
+  .teaser-steps span{display:flex;align-items:center;justify-content:center;
+    text-align:center;padding:9px 6px;font-size:11.5px;line-height:1.3;
+    min-width:0}
+  .teaser-steps b{margin-right:5px;flex:0 0 auto}
+  body.lang-bn .teaser-steps span{font-size:12px;line-height:1.4}
+  section.editorial .ed-copy .studio-btn,
+  .studio-btn{display:inline-flex;align-self:flex-start;width:auto;
+    min-width:0;max-width:100%;min-height:48px;margin-top:22px;
+    padding:10px 20px;gap:12px;font-size:12px;letter-spacing:.12em;
+    background:#fffefb;border:1.5px solid var(--brand-green);
+    color:var(--brand-green-deep);box-shadow:none}
+  body.lang-bn .studio-btn{font-size:15.5px;letter-spacing:0}
+  .studio-btn .sb-ar{width:26px;height:26px;font-size:14px;
+    background:#fffefb;border:1.5px solid var(--brand-green);
+    color:var(--brand-green-deep)}
+  .studio-btn:hover,.studio-btn:focus-visible,.studio-btn:active{
+    background:#fffefb;border-color:var(--brand-green-deep);
+    color:var(--brand-green-deep);box-shadow:none}
+  .studio-btn:hover .sb-ar,.studio-btn:focus-visible .sb-ar{
+    background:#fffefb;border-color:var(--brand-green-deep);
+    color:var(--brand-green-deep)}
+}
+@media(max-width:360px){
+  .teaser-steps{gap:5px}
+  .teaser-steps span{padding:8px 4px;font-size:10.5px}
+  body.lang-bn .teaser-steps span{font-size:11px}
+  .studio-btn{padding:10px 16px;font-size:11.5px;letter-spacing:.08em}
+}
+
+/* ===== CUSTOM STUDIO PAGE, phone: curtain wider, same height =====
+   The sticky curtain kept its height (--win-h unchanged) but
+   sat narrow in the middle with wide empty wall either side.
+   On a phone it now fills the width like the desktop scene:
+   the window/curtain takes 92% of the scene, the side gaps
+   shrink to a slim wall edge, and the height does not move.
+   The little room decor tucks right to the edges to suit. */
+@media(max-width:719px){
+  .previewcol{padding-left:6px;padding-right:6px}
+  .previewcol .windowbox{width:92%;max-width:none!important}
+  .previewcol .glass{height:var(--win-h)}
+  .previewcol .wall-panel{width:7%}
+  .previewcol .wall-panel.left{left:1%}
+  .previewcol .wall-panel.right{right:1%}
+  .previewcol .room-art{left:1.2%;width:20px;height:28px}
+  .previewcol .room-plant{left:.2%;transform:scale(.3)}
+  .previewcol .room-lamp{right:.4%;transform:scale(.28)}
+  .previewcol .rod{margin:0 -8px}
 }
 </style>
 </head>
